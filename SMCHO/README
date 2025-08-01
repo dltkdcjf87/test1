@@ -1,0 +1,9 @@
+	added files
+	- DGM_OA_main.cpp DGM_OA_main.h
+	- DGM_OA_send.cpp DGM_OA_send.h
+	- DGM_OA_recv.cpp DGM_OA_recv.h
+	- DGM_OA_lib.cpp  DGM_OA_lib.h
+
+	chaged files
+	- Makefile
+	- DGM_main.cpp

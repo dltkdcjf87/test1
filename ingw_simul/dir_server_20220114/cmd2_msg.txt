@@ -1,0 +1,10 @@
+GW2_SND         CCGENESYSGW           ASPB1     {148}
+{
+"Tid": 0,
+"Seq": 0,
+"Result": 0,
+"Svc": 11,
+"Msg": {
+"Cmd": 2,
+"Seq": "ASSR110191738271",
+"RoutingNumbers": ["0251148089","07077535315"]}}

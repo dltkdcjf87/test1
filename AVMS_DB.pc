@@ -1,0 +1,596 @@
+#include "AVMS_DB.h"
+
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+
+EXEC SQL INCLUDE SQLCA; 
+#include <sqlca.h>
+#include <sqlda.h>
+#include <sqlcpr.h>
+
+#define FAIL -1
+#define SUCCESS 0
+
+
+/* Oracle define */
+#define ORASLEN         4000
+#define ENDOFDATA       1403
+#define NULLDATA        -1405           /* Null Data Column             */
+#define MANYROWS        -2112         /* Too Many Rows Selected       */
+#define TERMINATE       -1092            /* Oracle Instance Terminate    */
+#define DISCONNECT      -3114           /* Oracle Disconnected          */
+#define IMM_SHUTDOWN    -1089      /* immediate shutdown in progress - no operations are permitte  */
+#define LINK_DISCONNECT -12203       /* unable to connect to destination     */
+
+pthread_mutex_t         db_mut;
+
+EXEC SQL BEGIN DECLARE SECTION;
+
+char ora_username[32];
+char ora_password[32];
+char ora_dsn[64];
+
+EXEC SQL END DECLARE SECTION;
+
+int g_AVMSDB_Connected;
+char remote_sessionid[32];
+extern char g_avmsConnStr[128];
+
+int connectRemoteDB( void );
+int disconnectRemoteDB( void );
+void* thrAVMSLinkChk(void *arg);
+
+extern void logprintf(char nDebugLevel, char *fmt, ...);
+
+#define DEBUG_LEVEL1    1
+#define DEBUG_LEVEL2    2
+#define DEBUG_LEVEL3    3
+#define DEBUG_ERROR     4
+#define DEBUG_INFO      5
+
+int isDisconnectChk(void)
+{
+  return g_AVMSDB_Connected;
+}
+
+int chkDisconnect(void)
+{
+  if( sqlca.sqlcode == DISCONNECT || sqlca.sqlcode == LINK_DISCONNECT ) {
+    g_AVMSDB_Connected = 0;
+    return 1;
+  }
+
+  return 0;
+}
+
+int initAVMSLink(void)
+{
+    g_AVMSDB_Connected = 0;
+
+    pthread_mutex_init(&db_mut, NULL);
+
+	pthread_t extThread;
+	pthread_create(&extThread, NULL, &thrAVMSLinkChk, (void*)0x00);
+	pthread_detach(extThread);
+}
+
+void* thrAVMSLinkChk(void *arg)
+{
+  strcpy( remote_sessionid, "RemoteDBSession");
+
+  while(1)
+  {
+    sleep(10);
+
+    if( g_AVMSDB_Connected == 0 ) {
+      connectRemoteDB();
+    }
+  }
+
+  return 0x00;
+}
+
+/*
+int main(int argc, char *argv[])
+{
+   strcpy( remote_sessionid, "RemoteDBSession");
+
+   connectRemoteDB();
+
+   //getAVMSSubInfo("1234");
+
+   disconnectRemoteDB();
+
+}
+*/
+
+
+int connectRemoteDB( void )
+{
+    EXEC SQL BEGIN DECLARE SECTION;
+
+    char session_name[256];
+
+    EXEC SQL END DECLARE SECTION;
+
+    EXEC SQL INCLUDE SQLCA;
+
+    if( g_avmsConnStr[0] == 0x00 ) return -1;
+    //strcpy( ora_dsn, "emsuser/emsuser@EMS" );
+    strcpy( ora_dsn, g_avmsConnStr );
+
+    pthread_mutex_lock(&db_mut);
+
+    logprintf(DEBUG_INFO, "[AVMS] Remote DB Connecting...\n");
+    EXEC SQL AT :remote_sessionid CONNECT :ora_dsn;
+
+    // EXEC SQL AT :session_name CONNECT :ora_username;
+    if(sqlca.sqlcode != 0)
+    {
+        logprintf(DEBUG_ERROR, "[AVMS] Remote DB Connect Fail [STR=%s]\n", g_avmsConnStr);
+        logprintf(DEBUG_ERROR, "[AVMS] SQL Error Code(%d) Str(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc);
+        pthread_mutex_unlock(&db_mut);
+
+        return FAIL;
+    }
+
+    logprintf(DEBUG_INFO, "[AVMS] Remote DB Connect Ok\n");
+
+    g_AVMSDB_Connected = 1;
+
+   pthread_mutex_unlock(&db_mut);
+
+    return SUCCESS;
+}
+
+int disconnectRemoteDB( void )
+{
+    EXEC SQL BEGIN DECLARE SECTION;
+
+    char session_name[256];
+
+    EXEC SQL END DECLARE SECTION;
+
+    EXEC SQL INCLUDE SQLCA;
+
+    pthread_mutex_lock(&db_mut);
+
+
+    EXEC SQL AT :remote_sessionid COMMIT WORK RELEASE;
+
+    logprintf(DEBUG_INFO, "[AVMS] Remote DB Disconnect Ok\n");
+    
+    g_AVMSDB_Connected = 0;
+
+    pthread_mutex_unlock(&db_mut);
+
+    return SUCCESS;
+}
+
+int strtrim( char *buff, int nLen )
+{
+  
+  nLen --;
+  while( buff[nLen] == ' ' && nLen >= 0) { buff[nLen] = 0x00; nLen--; }
+
+  
+  return 0;
+}
+
+int setAVMSSubInfo( char *sSubId, char *sGrtingDir, char *sGrtingFile, char *sGrtingYN )
+{
+  EXEC SQL BEGIN DECLARE SECTION;
+    char d_sSubID[23];
+    char d_sGrtingDir[21];
+    char d_sGrtingFile[61];
+    int  d_GrtingYN;
+  EXEC SQL END DECLARE SECTION;
+
+  pthread_mutex_lock(&db_mut);
+
+  if( isDisconnectChk() == 0 ) {
+    pthread_mutex_unlock(&db_mut);
+    return -99;
+  }
+
+  strcpy( d_sSubID, sSubId );
+
+  strcpy( d_sGrtingDir, sGrtingDir );
+  strcpy( d_sGrtingFile, sGrtingFile );
+  d_GrtingYN = (sGrtingYN[0] - '0');
+
+
+  EXEC SQL AT :remote_sessionid
+    UPDATE CD_SUBS_INFO
+       SET Personal_Grting_dir = :d_sGrtingDir
+         , Personal_Grting_file = :d_sGrtingFile
+         , Personal_Grting_YN = :d_GrtingYN
+     WHERE Subs_id = :d_sSubID;
+
+  if(sqlca.sqlcode == 1403) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] setAVMSSubInfo Data Not Found Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    return 0;
+  } else if(sqlca.sqlcode != SUCCESS) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] setAVMSSubInfo error Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    chkDisconnect();
+    return -1;
+  }
+
+  EXEC SQL AT :remote_sessionid COMMIT WORK;
+
+  pthread_mutex_unlock(&db_mut);
+ 
+ return 1; 
+}
+
+int getAVMSSubInfo( char *sSubId, char *sGrtingDir, char *sGrtingFile, char *sGrtingYN )
+{
+  EXEC SQL BEGIN DECLARE SECTION;
+    char d_sSubID[23];
+    char d_sBeginDate[16];
+    int  d_CosLevel;
+    int  d_OpUser;
+    char d_sGrtingDir[21];
+    char d_sGrtingFile[61];
+    int  d_GrtingYN;
+  EXEC SQL END DECLARE SECTION;
+
+  /* value init */
+  sGrtingDir[0] = 0x00;
+  sGrtingFile[0] = 0x00;
+  sGrtingYN[0] = '2'; // 미등록상태설정
+
+  pthread_mutex_lock(&db_mut);
+  if( isDisconnectChk() == 0 ) {
+    pthread_mutex_unlock(&db_mut);
+    return -99;
+  }
+
+  strcpy( d_sSubID, sSubId );
+  logprintf(DEBUG_LEVEL2, "[AVMS] getAVMSSubInfo subid=%s(%d)\n", d_sSubID, strlen(d_sSubID));
+
+
+  EXEC SQL AT :remote_sessionid
+    SELECT TO_CHAR( Begin_date, 'YYYYMMDDHH24MISS'), COS_level, Op_User, Personal_Grting_dir, Personal_Grting_file, Personal_Grting_YN
+      INTO :d_sBeginDate, :d_CosLevel, :d_OpUser, :d_sGrtingDir, :d_sGrtingFile, :d_GrtingYN
+      FROM CD_SUBS_INFO
+     WHERE Subs_id = :d_sSubID;
+
+  if(sqlca.sqlcode == 1403) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] getAVMSSubInfo Data Not Found Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    return 0;
+  } else if(sqlca.sqlcode != SUCCESS) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] getAVMSSubInfo error Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    chkDisconnect();
+    return -1;
+  }
+
+  strcpy( sGrtingDir, d_sGrtingDir );
+  strcpy( sGrtingFile, d_sGrtingFile );
+  if( d_GrtingYN == 1 ) sGrtingYN[0] = '1';
+  else sGrtingYN[0] = '2';
+
+  pthread_mutex_unlock(&db_mut);
+
+  return 1;
+}
+
+
+int getAVMSVoiceStateInfo( char *sSubId, int *nTotCnt, int *nNewCnt )
+{
+  EXEC SQL BEGIN DECLARE SECTION;
+    char d_sSubID[23];
+    int  d_VoiceCnt;
+    int  d_norecptCnt;
+    int  d_RetryCnt;
+  EXEC SQL END DECLARE SECTION;
+
+  *nTotCnt = *nNewCnt = 0;
+
+  pthread_mutex_lock(&db_mut);
+  if( isDisconnectChk() == 0 ) {
+    pthread_mutex_unlock(&db_mut);
+    return -99;
+  }
+  strcpy( d_sSubID, sSubId );
+  
+
+  EXEC SQL AT :remote_sessionid
+    SELECT Voice_cnt, Norecpt_Cnt, Retry_cnt
+      INTO :d_VoiceCnt, :d_norecptCnt, :d_RetryCnt
+      FROM CD_VOICESTATE_INFO
+     WHERE Subs_id = :d_sSubID;
+
+  if(sqlca.sqlcode == 1403) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] getAVMSVoiceStateInfo Data Not Found Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    return 0;
+  } else if(sqlca.sqlcode != SUCCESS) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] getAVMSVoiceStateInfo error Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    chkDisconnect();
+    return 0;
+  }
+
+  *nTotCnt = d_VoiceCnt;
+  *nNewCnt = d_norecptCnt;
+
+  pthread_mutex_unlock(&db_mut);
+
+  return 0;
+}
+
+int getAVMSVoiceInfo( char *sSubId, int *nCnt, VoiceData *pData )
+{
+  EXEC SQL BEGIN DECLARE SECTION;
+    char d_sSubID[23];
+    typedef struct {
+        char d_sRegDate[16];
+        char d_sVoiceDir[21];
+        char d_sVoiceFile[61];
+        int  d_State;
+        char d_sCaller[21];
+        char d_sPager[21];
+        int  d_Notify;
+    } Data;
+
+    Data data;
+  EXEC SQL END DECLARE SECTION;
+
+  int nCount = 0;
+
+  *nCnt = 0;
+
+  pthread_mutex_lock(&db_mut);
+  if( isDisconnectChk() == 0 ) {
+    pthread_mutex_unlock(&db_mut);
+    return -99;
+  }
+
+  strcpy( d_sSubID, sSubId );
+
+  EXEC SQL AT :remote_sessionid DECLARE LOCAL_DATA_CUR CURSOR FOR
+    SELECT TO_CHAR( Reg_date, 'YYYYMMDDHH24MISS'), Voice_dir, Voice_file, Voice_state, Caller_no, Pager_no, Notifying
+      FROM CD_VOICE_INFO
+     WHERE Subs_id = :d_sSubID
+  ORDER BY Voice_State DESC, Reg_date DESC;
+
+  EXEC SQL AT :remote_sessionid OPEN LOCAL_DATA_CUR;
+
+  while( 1 ) {
+    /* value init */
+    pData->d_sRegDate[0] = 0x00;
+    pData->d_sVoiceDir[0] = 0x00;
+    pData->d_sVoiceFile[0] = 0x00;
+    pData->d_sCaller[0] = 0x00;
+    pData->d_sPager[0] = 0x00;
+    pData->d_State = 0;
+    pData->d_Notify = 0;
+
+    EXEC SQL AT :remote_sessionid FETCH LOCAL_DATA_CUR
+           INTO :data.d_sRegDate
+              , :data.d_sVoiceDir
+              , :data.d_sVoiceFile
+              , :data.d_State
+              , :data.d_sCaller
+              , :data.d_sPager
+              , :data.d_Notify;
+
+    if(sqlca.sqlcode == 1403) {
+      break;
+    } else if(sqlca.sqlcode != SUCCESS) {
+      break;
+    }
+
+    strcpy( pData->d_sRegDate, data.d_sRegDate );
+    strcpy( pData->d_sVoiceDir, data.d_sVoiceDir );
+    strcpy( pData->d_sVoiceFile, data.d_sVoiceFile );
+    strcpy( pData->d_sCaller, data.d_sCaller );
+    strcpy( pData->d_sPager, data.d_sPager );
+    pData->d_State = data.d_State;
+    pData->d_Notify = data.d_Notify;
+
+    nCount++;
+    pData++;
+	//if( nCount == 24 ) break;
+
+  }
+
+/*
+  if( nCount == 0 ) { logprintf(DEBUG_ERROR, "[AVMS] getAVMSVoiceInfo Data Not Found Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+  } else logprintf(DEBUG_ERROR, "[AVMS] getAVMSVoiceInfo Count(%d)\n", nCount);
+*/
+
+  chkDisconnect();
+
+  EXEC SQL AT :remote_sessionid CLOSE LOCAL_DATA_CUR;
+
+  *nCnt = nCount;
+
+  pthread_mutex_unlock(&db_mut);
+
+  return 1;
+}
+  
+int setAVMSVoiceInfo( char *sSubId, char *sRegDate, char *sGrtingFile )
+{
+  EXEC SQL BEGIN DECLARE SECTION;
+    char d_sSubID[23];
+    char d_sBeginDate[16];
+    char d_sGrtingFile[61];
+  EXEC SQL END DECLARE SECTION;
+
+  strcpy( d_sSubID, sSubId );
+
+  pthread_mutex_lock(&db_mut);
+  if( isDisconnectChk() == 0 ) {
+    pthread_mutex_unlock(&db_mut);
+    return -99;
+  }
+
+  if( sRegDate[0] != 0x00 ) {
+    EXEC SQL AT :remote_sessionid
+      UPDATE CD_VOICE_INFO
+         SET Voice_State = 1
+       WHERE Subs_id = :d_sSubID
+         AND TO_CHAR(Reg_Date,'YYYYMMDDHH24MISS') = :sRegDate;
+  } else {
+    EXEC SQL AT :remote_sessionid
+      UPDATE CD_VOICE_INFO
+         SET Voice_State = 1
+       WHERE Subs_id = :d_sSubID
+         AND Voice_File = :sGrtingFile;
+  }
+
+  if(sqlca.sqlcode == 1403) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] setAVMSVoiceInfo Data Not Found Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    return 0;
+  } else if(sqlca.sqlcode != SUCCESS) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] setAVMSVoiceInfo error Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    chkDisconnect();
+    return -1;
+  }
+
+
+  int nTotCnt, nNewCnt;
+
+  pthread_mutex_unlock(&db_mut);
+
+  updateAVMSVoiceStateInfo( sSubId, &nTotCnt, &nNewCnt  );
+
+  return 1;
+}
+
+int delAVMSVoiceInfo( char *sSubId, char *sRegDate, char *sGrtingFile )
+{
+  EXEC SQL BEGIN DECLARE SECTION;
+    char d_sSubID[23];
+    char d_sBeginDate[16];
+    char d_sGrtingFile[61];
+  EXEC SQL END DECLARE SECTION;
+
+  strcpy( d_sSubID, sSubId );
+
+  pthread_mutex_lock(&db_mut);
+  if( isDisconnectChk() == 0 ) {
+    pthread_mutex_unlock(&db_mut);
+    return -99;
+  }
+ 
+  if( sRegDate[0] != 0x00 ) {
+    EXEC SQL AT :remote_sessionid
+      DELETE CD_VOICE_INFO
+       WHERE Subs_id = :d_sSubID
+         AND TO_CHAR(Reg_Date,'YYYYMMDDHH24MISS') = :sRegDate;
+  } else {
+    EXEC SQL AT :remote_sessionid
+      DELETE CD_VOICE_INFO
+       WHERE Subs_id = :d_sSubID
+         AND Voice_File = :sGrtingFile;
+  }
+
+  if(sqlca.sqlcode == 1403) {
+    logprintf(DEBUG_ERROR, "[AVMS] delAVMSVoiceInfo Data Not Found Code(%d) Str(%s) subid(%s) voice(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId, sGrtingFile);
+    pthread_mutex_unlock(&db_mut);
+    return 0;
+  } else if(sqlca.sqlcode != SUCCESS) {
+    logprintf(DEBUG_ERROR, "[AVMS] delAVMSVoiceInfo error Code(%d) Str(%s) subid(%s) voice(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId, sGrtingFile);
+    pthread_mutex_unlock(&db_mut);
+    chkDisconnect();
+    return -1;
+  }
+
+  EXEC SQL AT :remote_sessionid COMMIT WORK;
+
+  pthread_mutex_unlock(&db_mut);
+
+  int nTotCnt, nNewCnt;
+
+  updateAVMSVoiceStateInfo( sSubId, &nTotCnt, &nNewCnt  );
+
+  return 1;
+}
+
+int updateAVMSVoiceStateInfo( IN char *sSubId, OUT int *nTotCnt, OUT int *nNewCnt  )
+{
+  EXEC SQL BEGIN DECLARE SECTION;
+    char d_sSubID[23];
+    int  nCount, nNewCount;
+  EXEC SQL END DECLARE SECTION;
+
+  strcpy( d_sSubID, sSubId );
+  *nTotCnt = 0;
+  *nNewCnt = 0;
+
+  pthread_mutex_lock(&db_mut);
+
+  EXEC SQL AT :remote_sessionid
+    SELECT COUNT(*) 
+      INTO :nCount
+      FROM CD_VOICE_INFO
+     WHERE Subs_id = :d_sSubID;
+
+  if(sqlca.sqlcode == 1403) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] updateAVMSVoiceStateInfo Data Not Found Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    return 0;
+  } else if(sqlca.sqlcode != SUCCESS) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] updateAVMSVoiceStateInfo error Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    chkDisconnect();
+    return -1;
+  }
+
+  EXEC SQL AT :remote_sessionid
+    SELECT COUNT(*) 
+      INTO :nNewCount
+      FROM CD_VOICE_INFO
+     WHERE Subs_id = :d_sSubID
+       AND Voice_State = 2;
+
+  if(sqlca.sqlcode == 1403) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] updateAVMSVoiceStateInfo2 Data Not Found Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    return 0;
+  } else if(sqlca.sqlcode != SUCCESS) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] updateAVMSVoiceStateInfo2 error Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    chkDisconnect();
+    return -1;
+  }
+
+  EXEC SQL AT :remote_sessionid
+    UPDATE CD_VOICESTATE_INFO
+       SET Voice_Cnt = :nCount
+         , Norecpt_Cnt = :nNewCount
+     WHERE Subs_id = :d_sSubID;
+
+  if(sqlca.sqlcode == 1403) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] updateAVMSVoiceStateInfo3 Data Not Found Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    return 0;
+  } else if(sqlca.sqlcode != SUCCESS) {
+    pthread_mutex_unlock(&db_mut);
+    logprintf(DEBUG_ERROR, "[AVMS] updateAVMSVoiceStateInfo3 error Code(%d) Str(%s) subid(%s)\n", sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, sSubId);
+    chkDisconnect();
+    return -1;
+  }
+
+  EXEC SQL AT :remote_sessionid COMMIT WORK;
+
+  pthread_mutex_unlock(&db_mut);
+
+  *nTotCnt = nCount;
+  *nNewCnt = nNewCount;
+
+  return 1;
+}
+
+

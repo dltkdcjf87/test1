@@ -1,0 +1,152 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.8	//
+Add_Ingw_Message	ingw_manager.cpp	/^int INGW_MANAGER::Add_Ingw_Message(int nID, int nBoard, int nChannel, int nCallID)$/;"	f	class:INGW_MANAGER
+CheckMsg_Thread	ingw_manager.cpp	/^int INGW_MANAGER::CheckMsg_Thread()$/;"	f	class:INGW_MANAGER
+Clear_Ingw_Message	ingw_manager.cpp	/^int INGW_MANAGER::Clear_Ingw_Message(void)$/;"	f	class:INGW_MANAGER
+CloseConnection	ingw_manager.cpp	/^int INGW_MANAGER::CloseConnection(int nSession)$/;"	f	class:INGW_MANAGER
+DBIf_Thread	ingw_manager.cpp	/^int INGW_MANAGER::DBIf_Thread()$/;"	f	class:INGW_MANAGER
+DEBUG_ERROR	ingw_manager.cpp	7;"	d	file:
+DEBUG_INFO	ingw_manager.cpp	8;"	d	file:
+DEBUG_LEVEL1	ingw_manager.cpp	4;"	d	file:
+DEBUG_LEVEL2	ingw_manager.cpp	5;"	d	file:
+DEBUG_LEVEL3	ingw_manager.cpp	6;"	d	file:
+Find_Ingw_Message	ingw_manager.cpp	/^INGW_MSG_INFO* INGW_MANAGER::Find_Ingw_Message(int nID)$/;"	f	class:INGW_MANAGER
+GR_SESSION	ingw_manager.h	36;"	d
+GetProtocolID	ingw_manager.cpp	/^int	INGW_MANAGER::GetProtocolID(void)$/;"	f	class:INGW_MANAGER
+Get_Routing_idx	ingw_manager.cpp	/^int INGW_MANAGER::Get_Routing_idx()$/;"	f	class:INGW_MANAGER
+HBLock	ingw_manager.h	/^	void 	HBLock() 		{	pthread_mutex_lock(&m_pHBMutex); 		}$/;"	f	class:INGW_MANAGER
+HBLock2	ingw_manager.h	/^	void 	HBLock2() 		{	pthread_mutex_lock(&m_pHBMutex2); 		}$/;"	f	class:INGW_MANAGER
+HBUnlock	ingw_manager.h	/^	void 	HBUnlock() 	{	pthread_mutex_unlock(&m_pHBMutex); 	}$/;"	f	class:INGW_MANAGER
+HBUnlock2	ingw_manager.h	/^	void 	HBUnlock2() 	{	pthread_mutex_unlock(&m_pHBMutex2); 	}$/;"	f	class:INGW_MANAGER
+HH_SESSION	ingw_manager.h	35;"	d
+HeartBeat_Thread	ingw_manager.cpp	/^int INGW_MANAGER::HeartBeat_Thread()$/;"	f	class:INGW_MANAGER
+HeartBeat_Thread2	ingw_manager.cpp	/^int INGW_MANAGER::HeartBeat_Thread2()$/;"	f	class:INGW_MANAGER
+INGWLock	ingw_manager.h	/^	void 	INGWLock() 		{	pthread_mutex_lock(&m_pINGWMutex); 		}$/;"	f	class:INGW_MANAGER
+INGWUnlock	ingw_manager.h	/^	void 	INGWUnlock() 	{	pthread_mutex_unlock(&m_pINGWMutex); 	}$/;"	f	class:INGW_MANAGER
+INGW_ALIVE_REQ	ingw_manager.h	/^} INGW_ALIVE_REQ;$/;"	t	typeref:struct:__anon11
+INGW_ALIVE_RSP	ingw_manager.h	/^} INGW_ALIVE_RSP;$/;"	t	typeref:struct:__anon12
+INGW_COMMON_PARAM	ingw_manager.h	/^} INGW_COMMON_PARAM;$/;"	t	typeref:struct:__anon4
+INGW_COMMON_REQ	ingw_manager.h	/^} INGW_COMMON_REQ;$/;"	t	typeref:struct:__anon2
+INGW_COMMON_RSP	ingw_manager.h	/^} INGW_COMMON_RSP;$/;"	t	typeref:struct:__anon3
+INGW_HEADER	ingw_manager.h	/^} INGW_HEADER;$/;"	t	typeref:struct:__anon1
+INGW_MANAGER	ingw_manager.cpp	/^INGW_MANAGER::INGW_MANAGER()$/;"	f	class:INGW_MANAGER
+INGW_MANAGER	ingw_manager.h	/^class INGW_MANAGER$/;"	c
+INGW_MSG_INFO	ingw_manager.h	/^} INGW_MSG_INFO;$/;"	t	typeref:struct:__anon13
+INGW_REGISTER_REQ	ingw_manager.h	/^} INGW_REGISTER_REQ;$/;"	t	typeref:struct:__anon5
+INGW_REGISTER_RSP	ingw_manager.h	/^} INGW_REGISTER_RSP;$/;"	t	typeref:struct:__anon6
+INGW_RELEASE_REQ	ingw_manager.h	/^} INGW_RELEASE_REQ;$/;"	t	typeref:struct:__anon9
+INGW_RELEASE_RSP	ingw_manager.h	/^} INGW_RELEASE_RSP;$/;"	t	typeref:struct:__anon10
+INGW_SVC_INFO_REQ	ingw_manager.h	/^} INGW_SVC_INFO_REQ;$/;"	t	typeref:struct:__anon7
+INGW_SVC_INFO_RSP	ingw_manager.h	/^} INGW_SVC_INFO_RSP;$/;"	t	typeref:struct:__anon8
+Init	ingw_manager.cpp	/^void INGW_MANAGER::Init(char* pszServerAddr, int nPort, char *pszClientName, char* pszServerAddr2, int nPort2, char *pszClientName2,int nAliveTimer, int nAliveLimit, int nThreshold)$/;"	f	class:INGW_MANAGER
+InitSocket	ingw_manager.cpp	/^int INGW_MANAGER::InitSocket(int nSession)$/;"	f	class:INGW_MANAGER
+MAX_MSG_BUFFER	ingw_manager.h	30;"	d
+MAX_TPS_TIME	ingw_manager.h	29;"	d
+MapLock	ingw_manager.h	/^	void 	MapLock() 		{	pthread_mutex_lock(&m_pMapMutex); 		}$/;"	f	class:INGW_MANAGER
+MapUnlock	ingw_manager.h	/^	void 	MapUnlock() 	{	pthread_mutex_unlock(&m_pMapMutex); 	}$/;"	f	class:INGW_MANAGER
+NONE_SOCKET	ingw_manager.cpp	33;"	d	file:
+PROTOCOL_VERSION	ingw_manager.h	33;"	d
+ParsingParameter	ingw_manager.cpp	/^char* INGW_MANAGER::ParsingParameter(char *pBuf, char *pszParamID, char *pszValue)$/;"	f	class:INGW_MANAGER
+RecvMsg	ingw_manager.cpp	/^int INGW_MANAGER::RecvMsg(int nSession)$/;"	f	class:INGW_MANAGER
+RegisterConnectAlarm	ingw_manager.cpp	/^int	INGW_MANAGER::RegisterConnectAlarm(int nSession)$/;"	f	class:INGW_MANAGER
+RegisterINGWRecvAlarm	ingw_manager.cpp	/^int	INGW_MANAGER::RegisterINGWRecvAlarm(int nRate)$/;"	f	class:INGW_MANAGER
+ReleaseConnectAlarm	ingw_manager.cpp	/^int	INGW_MANAGER::ReleaseConnectAlarm(int nSession)$/;"	f	class:INGW_MANAGER
+ReleaseINGWRecvAlarm	ingw_manager.cpp	/^int	INGW_MANAGER::ReleaseINGWRecvAlarm(void)$/;"	f	class:INGW_MANAGER
+ResetConnection	ingw_manager.cpp	/^int INGW_MANAGER::ResetConnection(int nSession)$/;"	f	class:INGW_MANAGER
+Select_Thread	ingw_manager.cpp	/^int INGW_MANAGER::Select_Thread()$/;"	f	class:INGW_MANAGER
+Select_Thread2	ingw_manager.cpp	/^int INGW_MANAGER::Select_Thread2()$/;"	f	class:INGW_MANAGER
+Send_Ingw_Heartbeat	ingw_manager.cpp	/^int INGW_MANAGER::Send_Ingw_Heartbeat(int nSession)$/;"	f	class:INGW_MANAGER
+Send_Ingw_LogIn	ingw_manager.cpp	/^int INGW_MANAGER::Send_Ingw_LogIn(int nSession)$/;"	f	class:INGW_MANAGER
+Send_Ingw_SVC_Req	ingw_manager.cpp	/^int INGW_MANAGER::Send_Ingw_SVC_Req(SAM_HEAD *precHEAD, char *pszCallNum)$/;"	f	class:INGW_MANAGER
+TestSend_Ingw_SVC_Req	ingw_manager.cpp	/^int INGW_MANAGER::TestSend_Ingw_SVC_Req(void)$/;"	f	class:INGW_MANAGER
+UpdateTraffic	ingw_manager.cpp	/^int INGW_MANAGER::UpdateTraffic(int nASID, char *sSVCCD, int nOUTCnt, int nINCnt, int nLinkStatus)$/;"	f	class:INGW_MANAGER
+UpdateTraffic5min	ingw_manager.cpp	/^int INGW_MANAGER::UpdateTraffic5min(int nASID, char *sSVCCD, int nOUTCnt, int nINCnt, int nLinkStatus, int nSuccCnt, int nTimeout, int nError)$/;"	f	class:INGW_MANAGER
+__INGW_MANAGER_HEADER__	ingw_manager.h	2;"	d
+common_Param	ingw_manager.h	/^	INGW_COMMON_PARAM	common_Param;	\/\/ Error Code가 3인 경우만 유효$/;"	m	struct:__anon6
+common_Param	ingw_manager.h	/^	INGW_COMMON_PARAM	common_Param;$/;"	m	struct:__anon12
+common_Param	ingw_manager.h	/^	INGW_COMMON_PARAM	common_Param;$/;"	m	struct:__anon7
+common_Req	ingw_manager.h	/^	INGW_COMMON_REQ		common_Req;$/;"	m	struct:__anon11
+common_Req	ingw_manager.h	/^	INGW_COMMON_REQ		common_Req;$/;"	m	struct:__anon5
+common_Req	ingw_manager.h	/^	INGW_COMMON_REQ		common_Req;$/;"	m	struct:__anon7
+common_Req	ingw_manager.h	/^	INGW_COMMON_REQ		common_Req;$/;"	m	struct:__anon9
+common_Rsp	ingw_manager.h	/^	INGW_COMMON_RSP		common_Rsp;$/;"	m	struct:__anon10
+common_Rsp	ingw_manager.h	/^	INGW_COMMON_RSP		common_Rsp;$/;"	m	struct:__anon12
+common_Rsp	ingw_manager.h	/^	INGW_COMMON_RSP		common_Rsp;$/;"	m	struct:__anon6
+common_Rsp	ingw_manager.h	/^	INGW_COMMON_RSP		common_Rsp;$/;"	m	struct:__anon8
+head	ingw_manager.h	/^	INGW_HEADER		head;$/;"	m	struct:__anon2
+head	ingw_manager.h	/^	INGW_HEADER		head;$/;"	m	struct:__anon3
+ingw_checkmsg_thread	ingw_manager.cpp	/^void*	ingw_checkmsg_thread(void *arg)$/;"	f
+ingw_dbif_thread	ingw_manager.cpp	/^void*	ingw_dbif_thread(void *arg)$/;"	f
+ingw_heartbeat_thread	ingw_manager.cpp	/^void*	ingw_heartbeat_thread(void *arg)$/;"	f
+ingw_heartbeat_thread2	ingw_manager.cpp	/^void*	ingw_heartbeat_thread2(void *arg)$/;"	f
+ingw_select_thread	ingw_manager.cpp	/^void*	ingw_select_thread(void* arg)$/;"	f
+ingw_select_thread2	ingw_manager.cpp	/^void*	ingw_select_thread2(void* arg)$/;"	f
+m_ChkMsgThrad	ingw_manager.h	/^	pthread_t	m_ChkMsgThrad;$/;"	m	class:INGW_MANAGER
+m_CountLock	ingw_manager.h	/^	cMutex		m_CountLock;$/;"	m	class:INGW_MANAGER
+m_DBIfThread	ingw_manager.h	/^	pthread_t	m_DBIfThread;$/;"	m	class:INGW_MANAGER
+m_KeepAliveThread	ingw_manager.h	/^	pthread_t	m_KeepAliveThread;$/;"	m	class:INGW_MANAGER
+m_KeepAliveThread2	ingw_manager.h	/^	pthread_t	m_KeepAliveThread2;$/;"	m	class:INGW_MANAGER
+m_MsgMap	ingw_manager.h	/^	map<int, INGW_MSG_INFO*>	m_MsgMap;$/;"	m	class:INGW_MANAGER
+m_SelectThread	ingw_manager.h	/^	pthread_t	m_SelectThread;$/;"	m	class:INGW_MANAGER
+m_SelectThread2	ingw_manager.h	/^	pthread_t	m_SelectThread2;$/;"	m	class:INGW_MANAGER
+m_bAlarmFlag	ingw_manager.h	/^	bool		m_bAlarmFlag;		\/\/ INGW 연동 실패 장애 관리$/;"	m	class:INGW_MANAGER
+m_bAlarmFlag2	ingw_manager.h	/^	bool		m_bAlarmFlag2;		\/\/ INGW 연동 실패 장애 관리$/;"	m	class:INGW_MANAGER
+m_bConnFlag	ingw_manager.h	/^	bool		m_bConnFlag;		\/\/ INGW Tcp 연결 상태$/;"	m	class:INGW_MANAGER
+m_bConnFlag2	ingw_manager.h	/^	bool		m_bConnFlag2;		\/\/ INGW Tcp 연결 상태$/;"	m	class:INGW_MANAGER
+m_bLogInFlag	ingw_manager.h	/^	bool		m_bLogInFlag;		\/\/ INGW Login 성공 상태$/;"	m	class:INGW_MANAGER
+m_bLogInFlag2	ingw_manager.h	/^	bool		m_bLogInFlag2;		\/\/ INGW Login 성공 상태$/;"	m	class:INGW_MANAGER
+m_bPayPhoneSVC	ingw_manager.h	/^	bool		m_bPayPhoneSVC;	\/\/ INGW 연동 실패 시 선불폰 서비스 소통(true) or 제한(false)$/;"	m	class:INGW_MANAGER
+m_bRateAlarmFlag	ingw_manager.h	/^	bool		m_bRateAlarmFlag;	\/\/ INGW 연동 실패률 장애 관리$/;"	m	class:INGW_MANAGER
+m_nAlarmThreshold	ingw_manager.h	/^	int					m_nAlarmThreshold;$/;"	m	class:INGW_MANAGER
+m_nAliveLimit	ingw_manager.h	/^	int			m_nAliveLimit;$/;"	m	class:INGW_MANAGER
+m_nAliveTimer	ingw_manager.h	/^	int			m_nAliveTimer;$/;"	m	class:INGW_MANAGER
+m_nCounter	ingw_manager.h	/^	int			m_nCounter;$/;"	m	class:INGW_MANAGER
+m_nErrorCnt	ingw_manager.h	/^	int					m_nSuccCnt, m_nTimeoutCnt, m_nErrorCnt;$/;"	m	class:INGW_MANAGER
+m_nHBCount	ingw_manager.h	/^	int			m_nHBCount;	\/\/ HeartBeat 전송 Count$/;"	m	class:INGW_MANAGER
+m_nHBCount2	ingw_manager.h	/^	int			m_nHBCount2;	\/\/ HeartBeat 전송 Count$/;"	m	class:INGW_MANAGER
+m_nINGWInCnt	ingw_manager.h	/^	int					m_nINGWInCnt, m_nINGWOutCnt;$/;"	m	class:INGW_MANAGER
+m_nINGWOutCnt	ingw_manager.h	/^	int					m_nINGWInCnt, m_nINGWOutCnt;$/;"	m	class:INGW_MANAGER
+m_nPort	ingw_manager.h	/^	int			m_nPort;$/;"	m	class:INGW_MANAGER
+m_nPort2	ingw_manager.h	/^	int			m_nPort2;$/;"	m	class:INGW_MANAGER
+m_nSuccCnt	ingw_manager.h	/^	int					m_nSuccCnt, m_nTimeoutCnt, m_nErrorCnt;$/;"	m	class:INGW_MANAGER
+m_nTimeoutCnt	ingw_manager.h	/^	int					m_nSuccCnt, m_nTimeoutCnt, m_nErrorCnt;$/;"	m	class:INGW_MANAGER
+m_pHBMutex	ingw_manager.h	/^	pthread_mutex_t	m_pHBMutex;$/;"	m	class:INGW_MANAGER
+m_pHBMutex2	ingw_manager.h	/^	pthread_mutex_t	m_pHBMutex2;$/;"	m	class:INGW_MANAGER
+m_pINGWMutex	ingw_manager.h	/^	pthread_mutex_t 	m_pINGWMutex;$/;"	m	class:INGW_MANAGER
+m_pMapMutex	ingw_manager.h	/^	pthread_mutex_t	m_pMapMutex;$/;"	m	class:INGW_MANAGER
+m_sockfd	ingw_manager.h	/^	int			m_sockfd;$/;"	m	class:INGW_MANAGER
+m_sockfd2	ingw_manager.h	/^	int			m_sockfd2;$/;"	m	class:INGW_MANAGER
+m_status	ingw_manager.h	/^	char		m_status[2];        \/\/ INGW Status 상태 'A','B' ,'D'$/;"	m	class:INGW_MANAGER
+m_strClientName	ingw_manager.h	/^	char		m_strClientName[32];$/;"	m	class:INGW_MANAGER
+m_strClientName2	ingw_manager.h	/^	char		m_strClientName2[32];$/;"	m	class:INGW_MANAGER
+m_strServer	ingw_manager.h	/^	char		m_strServer[32];$/;"	m	class:INGW_MANAGER
+m_strServer2	ingw_manager.h	/^	char		m_strServer2[32];$/;"	m	class:INGW_MANAGER
+m_svc_status	ingw_manager.h	/^	char		m_svc_status[2];        \/\/ INGW PPDB Status 상태 'A','B' ,'D'$/;"	m	class:INGW_MANAGER
+m_szSessionID	ingw_manager.h	/^	char		m_szSessionID[50];	\/\/ Login 성공 시 세션 ID return 받음$/;"	m	class:INGW_MANAGER
+nBoard	ingw_manager.h	/^	int				nBoard;$/;"	m	struct:__anon13
+nCallID	ingw_manager.h	/^	unsigned int	nCallID;$/;"	m	struct:__anon13
+nChannel	ingw_manager.h	/^	int				nChannel;$/;"	m	struct:__anon13
+nErrCode	ingw_manager.h	/^	unsigned int	nErrCode;$/;"	m	struct:__anon3
+nOpCode	ingw_manager.h	/^	unsigned int	nOpCode;$/;"	m	struct:__anon1
+nParamSize	ingw_manager.h	/^	unsigned int	nParamSize;$/;"	m	struct:__anon4
+nProtoclID	ingw_manager.h	/^	unsigned int	nProtoclID;$/;"	m	struct:__anon1
+nSendTime	ingw_manager.h	/^	unsigned int	nSendTime;	\/\/ 메시지 전송 시간$/;"	m	struct:__anon13
+nSvcOP	ingw_manager.h	/^	unsigned int	nSvcOP;$/;"	m	struct:__anon1
+nTotParamCount	ingw_manager.h	/^	unsigned int	nTotParamCount;$/;"	m	struct:__anon1
+nTotParamSize	ingw_manager.h	/^	unsigned int	nTotParamSize;$/;"	m	struct:__anon1
+pszParam	ingw_manager.h	/^	char				pszParam[1];$/;"	m	struct:__anon8
+szClientName	ingw_manager.h	/^	char			szClientName[16];	\/\/ Client-Name + space(0x20)$/;"	m	struct:__anon1
+szLength	ingw_manager.h	/^	char			szLength[16];		\/\/ (Total Size - 64) + space(0x20)$/;"	m	struct:__anon1
+szMark	ingw_manager.h	/^	char			szMark[16];			\/\/ 'INGW' + space(0x20)$/;"	m	struct:__anon1
+szParamID	ingw_manager.h	/^	char			szParamID[3];	$/;"	m	struct:__anon4
+szParamType	ingw_manager.h	/^	char			szParamType[1];$/;"	m	struct:__anon4
+szParamValue	ingw_manager.h	/^	char			szParamValue[1];	\/\/ Size 가변$/;"	m	struct:__anon4
+szReserved	ingw_manager.h	/^	char			szReserved[12];$/;"	m	struct:__anon1
+szServiceName	ingw_manager.h	/^	char			szServiceName[16];	\/\/ 'INGW' + space(0x20)$/;"	m	struct:__anon1
+szSessionID	ingw_manager.h	/^	char			szSessionID[40];	$/;"	m	struct:__anon1
+szVersion	ingw_manager.h	/^	char			szVersion[4];		\/\/ PROTOCOL_VERSION$/;"	m	struct:__anon1
+~INGW_MANAGER	ingw_manager.cpp	/^INGW_MANAGER::~INGW_MANAGER()$/;"	f	class:INGW_MANAGER

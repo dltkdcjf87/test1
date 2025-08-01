@@ -1,0 +1,497 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.6	//
+ARR_MAX_CNT	sp_json.h	31;"	d
+AS_080_SVC_CODE	ingw_msg_manager.h	54;"	d
+AS_1541_SVC_CODE	ingw_msg_manager.h	52;"	d
+AS_15XX_SVC_CODE	ingw_msg_manager.h	53;"	d
+AS_CLI_NAME1	ingw_msg_manager.h	48;"	d
+AS_CLI_NAME2	ingw_msg_manager.h	49;"	d
+AS_FB_SVC_CODE	ingw_msg_manager.h	55;"	d
+AS_SR_SVC_CODE	ingw_msg_manager.h	56;"	d
+AlarmCode	server.h	/^	int		AlarmCode;$/;"	m	struct:_packet_alarm_
+AlarmDesc	server.h	/^	char	AlarmDesc[256];$/;"	m	struct:_packet_alarm_
+AlarmPhase	server.h	/^	int		AlarmPhase;$/;"	m	struct:_packet_alarm_
+AreaCode	ingw_msg_manager.h	/^        char AreaCode[11];$/;"	m	struct:_ingw_lbs_body_
+AsEmsID	server.h	/^	BYTE	AsEmsID;$/;"	m	struct:_packet_header_
+AsTid	ingw_msg_manager.h	/^	int  AsTid;$/;"	m	struct:_req_ingw_arsgw_
+AsTid	ingw_msg_manager.h	/^	int  AsTid;$/;"	m	struct:_req_ingw_arsgw_keep_
+AsTid	ingw_msg_manager.h	/^        int  AsTid;$/;"	m	struct:_res_ingw_arsgw_
+BYTE	server.h	/^typedef unsigned char   BYTE;$/;"	t
+BusyChannel	server.h	/^	unsigned int		BusyChannel;$/;"	m	struct:_packet_service_channel_
+BusyChannel	server.h	/^	unsigned int	BusyChannel;$/;"	m	struct:_service_channel_item_
+CFLAGS	Makefile	/^CFLAGS = -g -Wall -D_REENTRANT$/;"	m
+CHECKFIELD	ingw_msg_manager.h	58;"	d
+CHN_STAT_ITEM	server.h	/^}CHN_STAT_ITEM;$/;"	t	typeref:struct:_chn_stat_item_
+CHN_STAT_ITEM_SIZE	server.h	154;"	d
+CJsonUtil	sp_json.cpp	/^CJsonUtil::CJsonUtil()$/;"	f	class:CJsonUtil
+CJsonUtil	sp_json.h	/^class CJsonUtil {$/;"	c
+CMD_ARSGW	ingw_msg_manager.h	41;"	d
+CMD_ARSGW_EXIT	ingw_msg_manager.h	40;"	d
+CMD_ARSGW_KEEP	ingw_msg_manager.h	39;"	d
+CMD_PB_REQ	ingw_msg_manager.h	43;"	d
+CMD_PB_RES	ingw_msg_manager.h	44;"	d
+CMD_PB_RES_RET	ingw_msg_manager.h	45;"	d
+CMD_SIZE	sp_json.h	38;"	d
+COLON	sp_json.h	49;"	d
+CPP	Makefile	/^CPP = g++$/;"	m
+CPS	server.h	/^	unsigned int		CPS;$/;"	m	struct:_packet_service_channel_
+CPU	server.h	/^	int		CPU;$/;"	m	struct:_packet_resource_
+CR	sp_json.h	42;"	d
+CTN_MAX_LEN	sp_json.h	32;"	d
+Called	ingw_msg_manager.h	/^	char Called[24+1];$/;"	m	struct:_req_ingw_arsgw_
+Called	ingw_msg_manager.h	/^	char Called[24+1];$/;"	m	struct:_svc_sr_cmd4_
+Called	ingw_msg_manager.h	/^        char Called[24+1];$/;"	m	struct:_req_ingw_arsgw_keep_
+Called	ingw_msg_manager.h	/^    char Called[24+1];$/;"	m	struct:_svc_sr_cmd1_
+Calling	ingw_msg_manager.h	/^	char Calling[24+1];$/;"	m	struct:_req_ingw_arsgw_
+Calling	ingw_msg_manager.h	/^	char Calling[24+1];$/;"	m	struct:_req_ingw_rerouting_
+Calling	ingw_msg_manager.h	/^	char Calling[24+1];$/;"	m	struct:_svc_sr_cmd4_
+Calling	ingw_msg_manager.h	/^        char Calling[24+1];$/;"	m	struct:_req_ingw_arsgw_keep_
+Calling	ingw_msg_manager.h	/^        char Calling[24+1];$/;"	m	struct:_svc_sr_cmd1_
+Calling	ingw_msg_manager.h	/^    char Calling[24+1];$/;"	m	struct:_res_ingw_rerouting_
+ChBlocked	server.h	/^	char	ChBlocked;$/;"	m	struct:_packet_resource_
+ChPer	server.h	/^	unsigned short	ChPer;$/;"	m	struct:_packet_resource_
+ChUse	server.h	/^	unsigned short	ChUse;$/;"	m	struct:_packet_resource_
+ChassisNum	server.h	/^	BYTE	ChassisNum;$/;"	m	struct:_packet_alarm_
+Cmd	ingw_msg_manager.h	/^	int  Cmd;$/;"	m	struct:_req_ingw_arsgw_
+Cmd	ingw_msg_manager.h	/^	int  Cmd;$/;"	m	struct:_req_ingw_arsgw_keep_
+Cmd	ingw_msg_manager.h	/^	int Cmd;$/;"	m	struct:_req_ingw_rerouting_
+Cmd	ingw_msg_manager.h	/^        int  Cmd;$/;"	m	struct:_res_ingw_arsgw_
+Cmd	ingw_msg_manager.h	/^    int  Cmd;$/;"	m	struct:_svc_sr_cmd1_
+Cmd	ingw_msg_manager.h	/^    int  Cmd;$/;"	m	struct:_svc_sr_cmd2_
+Cmd	ingw_msg_manager.h	/^    int  Cmd;$/;"	m	struct:_svc_sr_cmd4_
+Cmd	ingw_msg_manager.h	/^    int Cmd;$/;"	m	struct:_res_ingw_rerouting_
+Count	server.h	/^	unsigned int		Count;$/;"	m	struct:_packet_service_channel_
+Count	server.h	/^    unsigned int    Count;$/;"	m	struct:_packet_channel_statics_
+CriticalCnt	server.h	/^	unsigned short	CriticalCnt;$/;"	m	struct:_packet_alarm_
+DELIM	sp_json.h	26;"	d
+DELIM1	sp_json.h	27;"	d
+DELIM2	sp_json.h	28;"	d
+DELIM3	sp_json.h	29;"	d
+DOUBLE_QUOTE	sp_json.h	44;"	d
+Data	server.h	/^	char	Data[1024];$/;"	m	struct:_packet_resourcetop_info_
+Data	server.h	/^	char    Data[1024];$/;"	m	struct:_packet_table_info_
+Direction	server.h	/^	unsigned short	Direction;$/;"	m	struct:_trace_response_
+Disk	server.h	/^	int		Disk;$/;"	m	struct:_packet_resource_
+FaultCnt	server.h	/^	unsigned short	FaultCnt;$/;"	m	struct:_packet_alarm_
+Flag	server.h	/^	BYTE	Flag;$/;"	m	struct:_service_channel_item_
+From	server.h	/^	char			From[32];$/;"	m	struct:_trace_response_
+From	server.h	/^    char    From[32];$/;"	m	struct:_trace_list_res_item
+HORI_TAB	sp_json.h	40;"	d
+INC	Makefile	/^INC = -I.$/;"	m
+INCS	Makefile	/^INCS = ${INCSv3}$/;"	m
+INCSv2	Makefile	/^INCSv2 = -I\/home\/godrm\/work\/include -I\/home\/mcpas\/inc\/BACK$/;"	m
+INCSv3	Makefile	/^INCSv3 = -I..\/include -I\/home\/mcpas\/inc\/$/;"	m
+INGW_COMM_BODY	ingw_msg_manager.h	/^}INGW_COMM_BODY;$/;"	t	typeref:struct:_ingw_common_body_
+INGW_COMM_BODY_SIZE	ingw_msg_manager.h	125;"	d
+INGW_FP_HEADER	ingw_msg_manager.h	/^}INGW_FP_HEADER;$/;"	t	typeref:struct:_ingw_header_
+INGW_FP_HEADER_SIZE	ingw_msg_manager.h	117;"	d
+INGW_HEADER	ingw_msg_manager.h	/^}INGW_HEADER;$/;"	t	typeref:struct:_ingw_header2_
+INGW_HEADER_SIZE	ingw_msg_manager.h	109;"	d
+INGW_HEARTBEAT_REQ_RES	ingw_msg_manager.h	26;"	d
+INGW_LBS_BODY	ingw_msg_manager.h	/^}INGW_LBS_BODY;$/;"	t	typeref:struct:_ingw_lbs_body_
+INGW_LBS_BODY_SIZE	ingw_msg_manager.h	135;"	d
+INGW_MSG_MANAGER	ingw_msg_manager.cpp	/^INGW_MSG_MANAGER::INGW_MSG_MANAGER()$/;"	f	class:INGW_MSG_MANAGER
+INGW_MSG_MANAGER	ingw_msg_manager.h	/^class INGW_MSG_MANAGER$/;"	c
+INGW_SERVICE_REG	ingw_msg_manager.h	22;"	d
+INGW_SERVICE_REG_ERR	ingw_msg_manager.h	24;"	d
+INGW_SERVICE_REG_OK	ingw_msg_manager.h	23;"	d
+INGW_SERVICE_UNREG	ingw_msg_manager.h	27;"	d
+INGW_SVC_ARSGW	ingw_msg_manager.h	33;"	d
+INGW_SVC_INFO_REQ_RES	ingw_msg_manager.h	25;"	d
+INGW_SVC_LBS	ingw_msg_manager.h	31;"	d
+INGW_SVC_PB	ingw_msg_manager.h	34;"	d
+INGW_SVC_PPDB	ingw_msg_manager.h	30;"	d
+INGW_SVC_REQ	ingw_msg_manager.h	32;"	d
+INGW_SVC_SMS	ingw_msg_manager.h	35;"	d
+INGW_SVC_SR	ingw_msg_manager.h	36;"	d
+IsReady	server.h	/^	unsigned int		IsReady;$/;"	m	struct:_packet_service_channel_
+KtAreaCodeL1	ingw_msg_manager.h	/^        char KtAreaCodeL1[7];$/;"	m	struct:_ingw_lbs_body_
+KtAreaCodeL2	ingw_msg_manager.h	/^        char KtAreaCodeL2[7];$/;"	m	struct:_ingw_lbs_body_
+KtAreaCodeL3	ingw_msg_manager.h	/^        char KtAreaCodeL3[7];$/;"	m	struct:_ingw_lbs_body_
+KtAreaCodeL4	ingw_msg_manager.h	/^        char KtAreaCodeL4[7];$/;"	m	struct:_ingw_lbs_body_
+LEFT_BRACE	sp_json.h	45;"	d
+LEFT_BRACKET	sp_json.h	47;"	d
+LF_NL	sp_json.h	41;"	d
+LIB	Makefile	/^LIB = -lm -lstdc++ -L\/home\/godrm\/work\/lib\/obj -lnet -lpthread -lthread -lcfg -L\/home\/mcpas\/lib -lbtxbus2$/;"	m
+LIBCFG	Makefile	/^LIBCFG = \/home\/godrm\/work\/lib\/libcfg$/;"	m
+LIBNET	Makefile	/^LIBNET = \/home\/godrm\/work\/lib\/libnet$/;"	m
+LIBTHREAD	Makefile	/^LIBTHREAD = \/home\/godrm\/work\/lib\/libthread$/;"	m
+LIBv3	Makefile	/^LIBv3 = -lm -lnsl -lstdc++ -lpthread -lrt -lresolv\\$/;"	m
+LLONG_INT	sp_json.h	/^typedef long long int LLONG_INT;$/;"	t
+LONG	server.h	/^typedef unsigned int    LONG;$/;"	t
+Length	server.h	/^	unsigned short	Length;$/;"	m	struct:_packet_header_
+Level	server.h	/^	char	Level;$/;"	m	struct:_packet_admin_login_result_
+LogTime	server.h	/^	int		LogTime;$/;"	m	struct:_packet_alarm_
+LogTime	server.h	/^	int		LogTime;$/;"	m	struct:_packet_resource_
+LogTime	server.h	/^	int	LogTime;$/;"	m	struct:_rebuilding_info_
+MAXLINE	server.cpp	16;"	d	file:
+MAXLINE	server_th.cpp	16;"	d	file:
+MEM	server.h	/^	int		MEM;$/;"	m	struct:_packet_resource_
+MSG_MAX_LEN	sp_json.h	34;"	d
+MZERO	sp_json.h	36;"	d
+MajorCnt	server.h	/^	unsigned short	MajorCnt;$/;"	m	struct:_packet_alarm_
+MaskingCnt	server.h	/^	unsigned short	MaskingCnt;$/;"	m	struct:_packet_alarm_
+MaskingOn	server.h	/^	BYTE	MaskingOn;$/;"	m	struct:_packet_alarm_
+MinorCnt	server.h	/^	unsigned short	MinorCnt;$/;"	m	struct:_packet_alarm_
+Mode	server.h	/^	BYTE	Mode;$/;"	m	struct:_packet_header_
+Mode	server.h	/^	BYTE	Mode;$/;"	m	struct:_packet_req_block_
+Mode	server.h	/^	BYTE	Mode;$/;"	m	struct:_packet_req_module_control_
+ModuleID	server.h	/^	BYTE	ModuleID;$/;"	m	struct:_packet_header_
+MsgID	server.h	/^	unsigned short	MsgID;$/;"	m	struct:_packet_header_
+Network	server.h	/^	int		Network;$/;"	m	struct:_packet_resource_
+OBJS	Makefile	/^OBJS= $(SRCS_CPP:.cpp=.o)$/;"	m
+OVERLOAD_REJECT	server.h	/^}OVERLOAD_REJECT;$/;"	t	typeref:struct:_overload_reject_
+OVERLOAD_REJECT_SIZE	server.h	147;"	d
+PACKET_ADMIN_LOGIN_RESULT	server.h	/^}PACKET_ADMIN_LOGIN_RESULT;$/;"	t	typeref:struct:_packet_admin_login_result_
+PACKET_ADMIN_LOGIN_RESULT_SIZE	server.h	110;"	d
+PACKET_ALARM	server.h	/^}PACKET_ALARM;$/;"	t	typeref:struct:_packet_alarm_
+PACKET_ALARM_SIZE	server.h	68;"	d
+PACKET_CHANNEL_STATICS	server.h	/^}PACKET_CHANNEL_STATICS;$/;"	t	typeref:struct:_packet_channel_statics_
+PACKET_CHANNEL_STATICS_SIZE	server.h	161;"	d
+PACKET_HEADER	server.h	/^}PACKET_HEADER;$/;"	t	typeref:struct:_packet_header_
+PACKET_HEADER_SIZE	server.h	22;"	d
+PACKET_MMC	server.h	/^}PACKET_MMC;$/;"	t	typeref:struct:_packet_mmc_
+PACKET_MMC_SIZE	server.h	116;"	d
+PACKET_REQ_ADMIN_LOGIN	server.h	/^}PACKET_REQ_ADMIN_LOGIN;$/;"	t	typeref:struct:_packet_req_admin_login_
+PACKET_REQ_ADMIN_LOGIN_SIZE	server.h	170;"	d
+PACKET_REQ_BLOCK	server.h	/^}PACKET_REQ_BLOCK;$/;"	t	typeref:struct:_packet_req_block_
+PACKET_REQ_BLOCK_SIZE	server.h	188;"	d
+PACKET_REQ_MODULE_CONTROL	server.h	/^}PACKET_REQ_MODULE_CONTROL;$/;"	t	typeref:struct:_packet_req_module_control_
+PACKET_REQ_MODULE_CONTROL_SIZE	server.h	176;"	d
+PACKET_REQ_RESOURCE	server.h	/^}PACKET_REQ_RESOURCE;$/;"	t	typeref:struct:_packet_req_resource_
+PACKET_REQ_RESOURCE_SIZE	server.h	181;"	d
+PACKET_REQ_TRAFFIC	server.h	/^}PACKET_REQ_TRAFFIC;$/;"	t	typeref:struct:_packet_req_traffic_
+PACKET_REQ_TRAFFIC_SIZE	server.h	209;"	d
+PACKET_RESOURCE	server.h	/^}PACKET_RESOURCE;$/;"	t	typeref:struct:_packet_resource_
+PACKET_RESOURCETOP_INFO	server.h	/^}PACKET_RESOURCETOP_INFO;$/;"	t	typeref:struct:_packet_resourcetop_info_
+PACKET_RESOURCETOP_INFO_SIZE	server.h	79;"	d
+PACKET_RESOURCE_SIZE	server.h	50;"	d
+PACKET_SERVICE_CHANNEL	server.h	/^}PACKET_SERVICE_CHANNEL;$/;"	t	typeref:struct:_packet_service_channel_
+PACKET_SERVICE_CHANNEL_SIZE	server.h	105;"	d
+PACKET_STATE	server.h	/^}PACKET_STATE;$/;"	t	typeref:struct:_packet_state_
+PACKET_STATE_SIZE	server.h	29;"	d
+PACKET_TABLE_INFO	server.h	/^}PACKET_TABLE_INFO;$/;"	t	typeref:struct:_packet_table_info_
+PACKET_TABLE_INFO_SIZE	server.h	84;"	d
+PORTNUM	server.cpp	17;"	d	file:
+PORTNUM	server_th.cpp	17;"	d	file:
+PassWord	server.h	/^	char	PassWord[32];$/;"	m	struct:_packet_req_admin_login_
+Passwd	ingw_msg_manager.h	/^	char Passwd[44+1];$/;"	m	struct:_req_ingw_rerouting_
+PayCalled	ingw_msg_manager.h	/^	char PayCalled[24+1];$/;"	m	struct:_req_ingw_arsgw_
+PayCalling	ingw_msg_manager.h	/^	char PayCalling[24+1];$/;"	m	struct:_req_ingw_arsgw_
+PayId	ingw_msg_manager.h	/^	char PayId[24+1];$/;"	m	struct:_req_ingw_arsgw_
+PaySvcKey	ingw_msg_manager.h	/^	int  PaySvcKey;$/;"	m	struct:_req_ingw_arsgw_
+Payment	ingw_msg_manager.h	/^	int Payment;$/;"	m	struct:_req_ingw_rerouting_
+PortNum	server.h	/^	unsigned short	PortNum;$/;"	m	struct:_packet_alarm_
+Provider	ingw_msg_manager.h	/^		char Provider[7];$/;"	m	struct:_ingw_lbs_body_
+REBUILDING_INFO	server.h	/^}REBUILDING_INFO;$/;"	t	typeref:struct:_rebuilding_info_
+REBUILDING_INFO_SIZE	server.h	74;"	d
+REQ_INGW_ARSGW	ingw_msg_manager.h	/^}REQ_INGW_ARSGW;$/;"	t	typeref:struct:_req_ingw_arsgw_
+REQ_INGW_ARSGW_EXIT	ingw_msg_manager.h	/^typedef struct _res_ingw_arsgw_ REQ_INGW_ARSGW_EXIT;$/;"	t	typeref:struct:_res_ingw_arsgw_
+REQ_INGW_ARSGW_KEEP	ingw_msg_manager.h	/^}REQ_INGW_ARSGW_KEEP;$/;"	t	typeref:struct:_req_ingw_arsgw_keep_
+REQ_INGW_ARSGW_KEEP_SIZE	ingw_msg_manager.h	165;"	d
+REQ_INGW_ARSGW_SIZE	ingw_msg_manager.h	150;"	d
+REQ_INGW_REROUTING	ingw_msg_manager.h	/^}REQ_INGW_REROUTING;$/;"	t	typeref:struct:_req_ingw_rerouting_
+REQ_INGW_REROUTING_RESULT	ingw_msg_manager.h	/^typedef struct _res_ingw_rerouting_ REQ_INGW_REROUTING_RESULT;$/;"	t	typeref:struct:_res_ingw_rerouting_
+REQ_INGW_REROUTING_SIZE	ingw_msg_manager.h	177;"	d
+REQ_SR_MSG_CMD1	ingw_msg_manager.h	/^}REQ_SR_MSG_CMD1;$/;"	t	typeref:struct:_svc_sr_cmd1_
+REQ_SR_MSG_CMD4	ingw_msg_manager.h	/^}REQ_SR_MSG_CMD4;$/;"	t	typeref:struct:_svc_sr_cmd4_
+REQ_SR_MSG_CMD4_SIZE	ingw_msg_manager.h	202;"	d
+REQ_TRAFFIC_MSG	server.h	/^}REQ_TRAFFIC_MSG;$/;"	t	typeref:struct:_req_traffic_msg_
+REQ_TRAFFIC_MSG_SIZE	server.h	216;"	d
+RES_INGW_ARSGW	ingw_msg_manager.h	/^}RES_INGW_ARSGW;$/;"	t	typeref:struct:_res_ingw_arsgw_
+RES_INGW_ARSGW_EXIT	ingw_msg_manager.h	/^typedef struct _res_ingw_arsgw_ RES_INGW_ARSGW_EXIT;$/;"	t	typeref:struct:_res_ingw_arsgw_
+RES_INGW_ARSGW_KEEP	ingw_msg_manager.h	/^typedef struct _res_ingw_arsgw_ RES_INGW_ARSGW_KEEP;$/;"	t	typeref:struct:_res_ingw_arsgw_
+RES_INGW_ARSGW_SIZE	ingw_msg_manager.h	156;"	d
+RES_INGW_REROUTING	ingw_msg_manager.h	/^}RES_INGW_REROUTING;$/;"	t	typeref:struct:_res_ingw_rerouting_
+RES_INGW_REROUTING_SIZE	ingw_msg_manager.h	184;"	d
+RES_SR_MSG_CMD2	ingw_msg_manager.h	/^}RES_SR_MSG_CMD2;$/;"	t	typeref:struct:_svc_sr_cmd2_
+RES_SR_MSG_CMD2_SIZE	ingw_msg_manager.h	192;"	d
+RIGHT_BRACE	sp_json.h	46;"	d
+RIGHT_BRACKET	sp_json.h	48;"	d
+RedunCnt	server.h	/^	unsigned short	RedunCnt;$/;"	m	struct:_packet_alarm_
+Rerouting	ingw_msg_manager.h	/^		char Rerouting[ARR_MAX_CNT][CTN_MAX_LEN];$/;"	m	struct:_svc_sr_cmd2_
+Rerouting	ingw_msg_manager.h	/^	char Rerouting[ARR_MAX_CNT][CTN_MAX_LEN];$/;"	m	struct:_svc_sr_cmd4_
+Role	server.h	/^	BYTE	Role;$/;"	m	struct:_packet_state_
+SOCK_SETSIZE	server.cpp	18;"	d	file:
+SOCK_SETSIZE	server_th.cpp	18;"	d	file:
+SPACE	sp_json.h	43;"	d
+SRCS_CPP	Makefile	/^SRCS_CPP= server.cpp ingw_msg_manager.cpp sp_json.cpp$/;"	m
+STR_MAX_LEN	sp_json.h	33;"	d
+SVC_CHANNEL_ITEM	server.h	/^}SVC_CHANNEL_ITEM;$/;"	t	typeref:struct:_service_channel_item_
+SVC_CHANNEL_ITEM_SIZE	server.h	95;"	d
+Seq	ingw_msg_manager.h	/^	char Seq[20+1];$/;"	m	struct:_svc_sr_cmd4_
+Seq	ingw_msg_manager.h	/^	char Seq[63+1];$/;"	m	struct:_req_ingw_rerouting_
+Seq	ingw_msg_manager.h	/^        char Seq[20+1];$/;"	m	struct:_svc_sr_cmd1_
+Seq	ingw_msg_manager.h	/^        char Seq[20+1];$/;"	m	struct:_svc_sr_cmd2_
+Seq	ingw_msg_manager.h	/^    char Seq[63+1];$/;"	m	struct:_res_ingw_rerouting_
+ServiceKey	server.h	/^	char	ServiceKey[16];$/;"	m	struct:_packet_req_traffic_
+ServiceKey	server.h	/^	char	ServiceKey[16];$/;"	m	struct:_service_channel_item_
+ServiceKey	server.h	/^	char	ServiceKey[64];$/;"	m	struct:_packet_req_block_
+ServiceKey	server.h	/^    char            ServiceKey[16];$/;"	m	struct:_packet_channel_statics_
+ServiceName	server.h	/^	char	ServiceName[32];$/;"	m	struct:_service_channel_item_
+SockFd	server.h	/^	unsigned short	SockFd;$/;"	m	struct:_packet_header_
+Subscriber	ingw_msg_manager.h	/^	char Subscriber[24+1];$/;"	m	struct:_req_ingw_arsgw_
+Subscriber	ingw_msg_manager.h	/^        char Subscriber[24+1];$/;"	m	struct:_req_ingw_arsgw_keep_
+Subscriber	ingw_msg_manager.h	/^    char Subscriber[24+1];$/;"	m	struct:_svc_sr_cmd1_
+Subscriber	ingw_msg_manager.h	/^    char Subscriber[24+1];$/;"	m	struct:_svc_sr_cmd4_
+SvrID	server.h	/^	BYTE	SvrID;$/;"	m	struct:_packet_header_
+TARGET	Makefile	/^TARGET = server$/;"	m
+TH_DATA	server_th.cpp	/^}TH_DATA;$/;"	t	typeref:struct:_th_data	file:
+TID_MAX_CNT	sp_json.h	35;"	d
+TOP_REQ_5	server.h	/^}TOP_REQ_5;$/;"	t	typeref:struct:_top_req_5_
+TOP_REQ_5_SIZE	server.h	201;"	d
+TRACE_LIST_RESPONSE	server.h	/^}TRACE_LIST_RESPONSE;$/;"	t	typeref:struct:_trace_list_response_
+TRACE_LIST_RESPONSE_SIZE	server.h	141;"	d
+TRACE_LIST_RES_ITEM	server.h	/^}TRACE_LIST_RES_ITEM;$/;"	t	typeref:struct:_trace_list_res_item
+TRACE_LIST_RES_ITEM_SIZE	server.h	135;"	d
+TRACE_REQUEST	server.h	/^}TRACE_REQUEST;$/;"	t	typeref:struct:_trace_request_
+TRACE_REQUEST_SIZE	server.h	196;"	d
+TRACE_RESPONSE	server.h	/^}TRACE_RESPONSE;$/;"	t	typeref:struct:_trace_response_
+TRACE_RESPONSE_SIZE	server.h	126;"	d
+TRY_COUNT	sp_json.h	30;"	d
+T_MSG	server.h	/^}T_MSG;$/;"	t	typeref:struct:_test_msg_
+T_MSG2	server.h	/^}T_MSG2;$/;"	t	typeref:struct:_test_msg2_
+T_MSG3	server.h	/^}T_MSG3;$/;"	t	typeref:struct:_test_msg3_
+To	server.h	/^	char			To[32];$/;"	m	struct:_trace_response_
+To	server.h	/^    char    To[32];$/;"	m	struct:_trace_list_res_item
+TotalChannel	server.h	/^	unsigned int		TotalChannel;$/;"	m	struct:_packet_service_channel_
+TotalChannel	server.h	/^	unsigned int	TotalChannel;$/;"	m	struct:_service_channel_item_
+TotalSuccess	server.h	/^	unsigned int	TotalSuccess;$/;"	m	struct:_service_channel_item_
+TotalSuccess	server.h	/^    unsigned int    TotalSuccess;$/;"	m	struct:_chn_stat_item_
+TotalUsage	server.h	/^	unsigned int	TotalUsage;$/;"	m	struct:_service_channel_item_
+TotalUsage	server.h	/^    unsigned int    TotalUsage;$/;"	m	struct:_chn_stat_item_
+Type	server.h	/^	BYTE	Type;	$/;"	m	struct:_packet_req_module_control_
+Type	server.h	/^	BYTE	Type;$/;"	m	struct:_packet_req_block_
+Type	server.h	/^	BYTE	Type;$/;"	m	struct:_packet_req_resource_
+UserID	server.h	/^	char	UserID[32];$/;"	m	struct:_packet_req_admin_login_
+WORD	server.h	/^typedef unsigned short  WORD;$/;"	t
+WarningCnt	server.h	/^	unsigned short	WarningCnt;$/;"	m	struct:_packet_alarm_
+__CLI_SOCK_H__	server.h	3;"	d
+__DEFINE_INGW_MSG_H__	ingw_msg_manager.h	17;"	d
+__SP_JSON_H__	sp_json.h	17;"	d
+_chn_stat_item_	server.h	/^typedef struct _chn_stat_item_{$/;"	s
+_ingw_common_body_	ingw_msg_manager.h	/^typedef struct _ingw_common_body_{$/;"	s
+_ingw_header2_	ingw_msg_manager.h	/^typedef struct _ingw_header2_{$/;"	s
+_ingw_header_	ingw_msg_manager.h	/^typedef struct _ingw_header_{$/;"	s
+_ingw_lbs_body_	ingw_msg_manager.h	/^typedef struct _ingw_lbs_body_{$/;"	s
+_overload_reject_	server.h	/^typedef struct _overload_reject_{$/;"	s
+_packet_admin_login_result_	server.h	/^typedef struct _packet_admin_login_result_{$/;"	s
+_packet_alarm_	server.h	/^typedef struct _packet_alarm_{$/;"	s
+_packet_channel_statics_	server.h	/^typedef struct _packet_channel_statics_{$/;"	s
+_packet_header_	server.h	/^typedef struct _packet_header_{$/;"	s
+_packet_mmc_	server.h	/^typedef struct _packet_mmc_{$/;"	s
+_packet_req_admin_login_	server.h	/^typedef struct _packet_req_admin_login_{$/;"	s
+_packet_req_block_	server.h	/^typedef struct _packet_req_block_{$/;"	s
+_packet_req_module_control_	server.h	/^typedef struct _packet_req_module_control_{$/;"	s
+_packet_req_resource_	server.h	/^typedef struct _packet_req_resource_{$/;"	s
+_packet_req_traffic_	server.h	/^typedef struct _packet_req_traffic_{$/;"	s
+_packet_resource_	server.h	/^typedef struct _packet_resource_{$/;"	s
+_packet_resourcetop_info_	server.h	/^typedef struct _packet_resourcetop_info_{$/;"	s
+_packet_service_channel_	server.h	/^typedef struct _packet_service_channel_{$/;"	s
+_packet_state_	server.h	/^typedef struct _packet_state_{$/;"	s
+_packet_table_info_	server.h	/^typedef struct _packet_table_info_{$/;"	s
+_rebuilding_info_	server.h	/^typedef struct _rebuilding_info_{$/;"	s
+_req_ingw_arsgw_	ingw_msg_manager.h	/^typedef struct _req_ingw_arsgw_{\/\/ê¸ˆìœµê²°ìž¬ ì¤‘ê³„ ìš”ì²­$/;"	s
+_req_ingw_arsgw_keep_	ingw_msg_manager.h	/^typedef struct _req_ingw_arsgw_keep_{$/;"	s
+_req_ingw_rerouting_	ingw_msg_manager.h	/^typedef struct _req_ingw_rerouting_{$/;"	s
+_req_traffic_msg_	server.h	/^typedef struct _req_traffic_msg_{$/;"	s
+_res_ingw_arsgw_	ingw_msg_manager.h	/^typedef struct _res_ingw_arsgw_{$/;"	s
+_res_ingw_rerouting_	ingw_msg_manager.h	/^typedef struct _res_ingw_rerouting_{$/;"	s
+_service_channel_item_	server.h	/^typedef struct _service_channel_item_{$/;"	s
+_svc_sr_cmd1_	ingw_msg_manager.h	/^typedef struct _svc_sr_cmd1_{$/;"	s
+_svc_sr_cmd2_	ingw_msg_manager.h	/^typedef struct _svc_sr_cmd2_{$/;"	s
+_svc_sr_cmd4_	ingw_msg_manager.h	/^typedef struct _svc_sr_cmd4_{$/;"	s
+_test_msg2_	server.h	/^typedef struct _test_msg2_{$/;"	s
+_test_msg3_	server.h	/^typedef struct _test_msg3_{$/;"	s
+_test_msg_	server.h	/^typedef struct _test_msg_{$/;"	s
+_th_data	server_th.cpp	/^typedef struct _th_data{$/;"	s	file:
+_top_req_5_	server.h	/^typedef struct _top_req_5_{	$/;"	s
+_trace_list_res_item	server.h	/^typedef struct _trace_list_res_item{$/;"	s
+_trace_list_response_	server.h	/^typedef struct _trace_list_response_{$/;"	s
+_trace_request_	server.h	/^typedef struct _trace_request_{$/;"	s
+_trace_response_	server.h	/^typedef struct _trace_response_{$/;"	s
+aPharse	server.h	/^	BYTE	aPharse;$/;"	m	struct:_packet_state_
+aaa	server.cpp	/^int aaa=9000001;$/;"	v
+aaa	server_th.cpp	/^int aaa=9000001;$/;"	v
+alarmLevel	server.h	/^	BYTE	alarmLevel;$/;"	m	struct:_overload_reject_
+alarmLevel	server.h	/^	BYTE	alarmLevel;$/;"	m	struct:_rebuilding_info_
+body	server.h	/^	PACKET_REQ_TRAFFIC  body;$/;"	m	struct:_req_traffic_msg_
+body	server.h	/^	PACKET_SERVICE_CHANNEL  body;$/;"	m	struct:_test_msg_
+body	server.h	/^    PACKET_CHANNEL_STATICS  body;$/;"	m	struct:_test_msg2_
+body	server.h	/^    PACKET_RESOURCE  		body;$/;"	m	struct:_test_msg3_
+body_size	ingw_msg_manager.h	/^        char body_size[16];$/;"	m	struct:_ingw_header2_
+body_size	ingw_msg_manager.h	/^        char body_size[16];$/;"	m	struct:_ingw_header_
+buf	server_th.cpp	/^	char buf[MAXLINE];$/;"	m	struct:_th_data	file:
+channellevel	server.h	/^	BYTE	channellevel;$/;"	m	struct:_packet_resource_
+client	ingw_msg_manager.h	/^        char client[16];$/;"	m	struct:_ingw_header2_
+client	ingw_msg_manager.h	/^        char client[16];$/;"	m	struct:_ingw_header_
+cmd	ingw_msg_manager.h	/^        char cmd[16];$/;"	m	struct:_ingw_header2_
+cmd	ingw_msg_manager.h	/^        char cmd[16];$/;"	m	struct:_ingw_header_
+color	server.h	/^	BYTE	color;$/;"	m	struct:_packet_mmc_
+content	server.h	/^	char	content[256];$/;"	m	struct:_rebuilding_info_
+convertValueToStrJson	sp_json.cpp	/^char* CJsonUtil::convertValueToStrJson(char *az_value)$/;"	f	class:CJsonUtil
+convertValueToStrJsonDf	ingw_msg_manager.h	93;"	d
+count	server.h	/^	int	count;$/;"	m	struct:_trace_list_response_
+count	server.h	/^    int 	count;$/;"	m	struct:_trace_list_res_item
+cpulevel	server.h	/^	BYTE	cpulevel;$/;"	m	struct:_packet_resource_
+createArsTransBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createArsTransBodyMsg(char *az_body_buf,int an_tid, int an_result,int an_cmd,int an_as_tid)$/;"	f	class:INGW_MSG_MANAGER
+createArsgwReqBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createArsgwReqBodyMsg(char *az_body_buf,char *az_calling,char *az_called, char *az_subscriber, char *az_paycalling,$/;"	f	class:INGW_MSG_MANAGER
+createCmd2SRReroutingBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createCmd2SRReroutingBodyMsg(long long int an_tid,char *az_body_buf,char *az_seq,char (*az_rt_num_list)[CTN_MAX_LEN],int an_list_cnt)$/;"	f	class:INGW_MSG_MANAGER
+createHeaderMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createHeaderMsg(char *az_header_b,char *az_cmd,char *az_client,char *az_service,char *az_body_size)$/;"	f	class:INGW_MSG_MANAGER
+createReqArsTransKeepBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createReqArsTransKeepBodyMsg(char *az_body_buf,char *az_caling,char *az_called,char *az_subscriber,int az_as_tid)$/;"	f	class:INGW_MSG_MANAGER
+createReqLBSBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createReqLBSBodyMsg(char *az_body_buf,char *az_mdn, char *az_calling, char *az_subscriber)$/;"	f	class:INGW_MSG_MANAGER
+createReqReroutingBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createReqReroutingBodyMsg(char *az_body_buf,char *az_calling, char *az_seq,char *az_passwd, int an_payment)$/;"	f	class:INGW_MSG_MANAGER
+createReqSRRTResBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createReqSRRTResBodyMsg(char *az_body_buf,int an_tid,int an_cmd ,char *az_seq, char *az_calling, char *az_called, char *az_subscriber,char (*az_rt_num_list)[CTN_MAX_LEN],char (*az_ret_num_list)[CTN_MAX_LEN],int an_list_cnt,char *az_start_time,char *az_end_time)$/;"	f	class:INGW_MSG_MANAGER
+createReqSRReroutingBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createReqSRReroutingBodyMsg(char *az_body_buf,char *az_seq, char *az_calling, char *az_called, char *az_subscriber)$/;"	f	class:INGW_MSG_MANAGER
+createResReroutingBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createResReroutingBodyMsg(char *az_body_buf,int an_result,char *az_calling, char *az_seq,char *az_comm_seq)$/;"	f	class:INGW_MSG_MANAGER
+createResReroutingResBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createResReroutingResBodyMsg(char *az_body_buf,int an_tid,int an_result,char *az_calling, char *az_seq)$/;"	f	class:INGW_MSG_MANAGER
+createRespLBSBodyMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createRespLBSBodyMsg(char *az_body_buf,int an_tid,int an_seq, int an_svc, int an_result,char (*az_kt_area_code)[CMD_SIZE], char *az_area_code)$/;"	f	class:INGW_MSG_MANAGER
+createRspArsgwBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createRspArsgwBodyMsg(char *az_body_buf,LLONG_INT an_tid, int an_result,int an_cmd,int an_as_tid,char *az_pay_id)$/;"	f	class:INGW_MSG_MANAGER
+createSMSBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createSMSBodyMsg(char *az_body_buf,char *az_calling, char *az_called, char *az_callback, int an_text_len, char *az_text, int an_chg_flag, int an_chg_code,char *az_chg_name)$/;"	f	class:INGW_MSG_MANAGER
+createSvcHBMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createSvcHBMsg(char *az_header_b)$/;"	f	class:INGW_MSG_MANAGER
+createSvcHBRespMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createSvcHBRespMsg(char *az_header_b,char *az_cmd,char *az_client)$/;"	f	class:INGW_MSG_MANAGER
+createSvcRegMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createSvcRegMsg(char *az_header_b)$/;"	f	class:INGW_MSG_MANAGER
+createSvcRegRespMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createSvcRegRespMsg(char *az_header_b,char *az_cmd,char *az_client)$/;"	f	class:INGW_MSG_MANAGER
+createSvcUnreg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createSvcUnreg(char *az_header_b)$/;"	f	class:INGW_MSG_MANAGER
+delWSValueJson	sp_json.cpp	/^int CJsonUtil::delWSValueJson(char* az_value)$/;"	f	class:CJsonUtil
+delWSValueJsonDf	ingw_msg_manager.h	73;"	d
+disklevel	server.h	/^	BYTE	disklevel;$/;"	m	struct:_packet_resource_
+fd	server_th.cpp	/^	int fd;$/;"	m	struct:_th_data	file:
+from	server.h	/^	char			from[32];$/;"	m	struct:_trace_request_
+from	server.h	/^	char	from[10];$/;"	m	struct:_packet_req_traffic_
+g_Tid_cnt	sp_json.h	/^	int  g_Tid_cnt;	$/;"	m	class:CJsonUtil
+g_chk_end_p	sp_json.h	/^	char g_chk_end_p[3][2];$/;"	m	class:CJsonUtil
+g_cjson	sp_json.cpp	/^CJsonUtil g_cjson;$/;"	v
+g_end_count	server.cpp	/^int g_end_count=0;$/;"	v
+g_end_count	server_th.cpp	/^int g_end_count=0;$/;"	v
+g_fd	server_th.cpp	/^int g_fd;$/;"	v
+g_keep_count	server.cpp	/^int g_keep_count=0;$/;"	v
+g_keep_count	server_th.cpp	/^int g_keep_count=0;$/;"	v
+g_th	server_th.cpp	/^pthread_t   g_th;$/;"	v
+getASClientName	ingw_msg_manager.cpp	/^char* INGW_MSG_MANAGER::getASClientName()$/;"	f	class:INGW_MSG_MANAGER
+getArrayNbJson	sp_json.cpp	/^int CJsonUtil::getArrayNbJson(char* az_arr_msg,char (*az_arr_buf)[CTN_MAX_LEN])$/;"	f	class:CJsonUtil
+getArrayNbJsonDf	ingw_msg_manager.h	82;"	d
+getArrayStrJson	sp_json.cpp	/^int CJsonUtil::getArrayStrJson(char* az_arr_msg,char (*az_arr_buf)[CTN_MAX_LEN])$/;"	f	class:CJsonUtil
+getArrayStrJsonDf	ingw_msg_manager.h	81;"	d
+getArsgwReqBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getArsgwReqBodyMsg(char *az_arsgw_body_msg,INGW_COMM_BODY *axp_comm_body,REQ_INGW_ARSGW *axp_req_ingw_arsgw)$/;"	f	class:INGW_MSG_MANAGER
+getArsgwTransBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getArsgwTransBodyMsg(char *az_arsgw_body_msg,INGW_COMM_BODY *axp_comm_body,RES_INGW_ARSGW *axp_res_ingw_arsgw)$/;"	f	class:INGW_MSG_MANAGER
+getAsTidARSGWBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getAsTidARSGWBodyMsg(char *az_ars_body_msg)$/;"	f	class:INGW_MSG_MANAGER
+getCheckType	sp_json.cpp	/^int CJsonUtil::getCheckType(char ac_delim)$/;"	f	class:CJsonUtil
+getCheckTypeDf	ingw_msg_manager.h	89;"	d
+getCmdARSGWBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getCmdARSGWBodyMsg(char *az_ars_body_msg)$/;"	f	class:INGW_MSG_MANAGER
+getCmdSRBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getCmdSRBodyMsg(char *az_body_msg)$/;"	f	class:INGW_MSG_MANAGER
+getCommonBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getCommonBodyMsg(char *az_comm_body_msg,INGW_COMM_BODY *axp_comm_body)$/;"	f	class:INGW_MSG_MANAGER
+getReqCmd1SRBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getReqCmd1SRBodyMsg(char *az_body_msg,INGW_COMM_BODY *axp_comm_body,REQ_SR_MSG_CMD1 *axp_sr_msg)$/;"	f	class:INGW_MSG_MANAGER
+getReqHeaderMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::getReqHeaderMsg(char *az_resp_msg,INGW_FP_HEADER *axp_ingw_header)$/;"	f	class:INGW_MSG_MANAGER
+getReqSRRoutingBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getReqSRRoutingBodyMsg(char *az_body_msg,INGW_COMM_BODY *axp_comm_body,REQ_SR_MSG_CMD4 *axp_sr_msg)$/;"	f	class:INGW_MSG_MANAGER
+getReroutingBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getReroutingBodyMsg(char *az_arsgw_body_msg,INGW_COMM_BODY *axp_comm_body,REQ_INGW_REROUTING *axp_res_ingw_rerouting)$/;"	f	class:INGW_MSG_MANAGER
+getReroutingResultBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getReroutingResultBodyMsg(char *az_arsgw_body_msg,INGW_COMM_BODY *axp_comm_body,REQ_INGW_REROUTING_RESULT *axp_res_ingw_rerouting_result)$/;"	f	class:INGW_MSG_MANAGER
+getResSRRoutingBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getResSRRoutingBodyMsg(char *az_body_msg,INGW_COMM_BODY *axp_comm_body,RES_SR_MSG_CMD2 *axp_sr_msg)$/;"	f	class:INGW_MSG_MANAGER
+getRespHeaderMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::getRespHeaderMsg(char *az_resp_msg,INGW_FP_HEADER *axp_ingw_header)$/;"	f	class:INGW_MSG_MANAGER
+getRespLBSBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getRespLBSBodyMsg(char *az_lbs_body_msg,INGW_COMM_BODY *axp_comm_body,INGW_LBS_BODY *axp_lbs_body)$/;"	f	class:INGW_MSG_MANAGER
+getTokenJson	sp_json.cpp	/^int CJsonUtil::getTokenJson(char *message,char (*str)[CTN_MAX_LEN],char* delim) \/\/char str[][12]        $/;"	f	class:CJsonUtil
+getTokenJsonDf	ingw_msg_manager.h	74;"	d
+getValueArrayJson	sp_json.cpp	/^int CJsonUtil::getValueArrayJson(char* az_in_msg,char* az_name,char *az_arr_val)$/;"	f	class:CJsonUtil
+getValueArrayJsonDf	ingw_msg_manager.h	80;"	d
+getValueEndPointJson	sp_json.cpp	/^char* CJsonUtil::getValueEndPointJson(char* az_start_p, int an_type)$/;"	f	class:CJsonUtil
+getValueEndPointJsonDf	ingw_msg_manager.h	85;"	d
+getValueNumberJson	sp_json.cpp	/^LLONG_INT CJsonUtil::getValueNumberJson(char* az_in_msg,char* az_name)$/;"	f	class:CJsonUtil
+getValueNumberJsonDf	ingw_msg_manager.h	78;"	d
+getValueObjectJson	sp_json.cpp	/^int CJsonUtil::getValueObjectJson(char* az_in_msg,char* az_name,char* az_st_val)$/;"	f	class:CJsonUtil
+getValueObjectJsonDf	ingw_msg_manager.h	84;"	d
+getValueStr2Json	sp_json.cpp	/^int CJsonUtil::getValueStr2Json(char* az_in_msg,char* az_name,char* az_value,int an_type)$/;"	f	class:CJsonUtil
+getValueStr2JsonDf	ingw_msg_manager.h	83;"	d
+getValueStrJson	sp_json.cpp	/^int CJsonUtil::getValueStrJson(char* az_in_msg,char* az_name,char* az_value)$/;"	f	class:CJsonUtil
+getValueStrJsonDf	ingw_msg_manager.h	79;"	d
+getValueTidJson	sp_json.cpp	/^int CJsonUtil::getValueTidJson()$/;"	f	class:CJsonUtil
+getValueTidJsonDf	ingw_msg_manager.h	98;"	d
+header	server.h	/^	PACKET_HEADER 		header;$/;"	m	struct:_req_traffic_msg_
+header	server.h	/^	PACKET_HEADER           header;$/;"	m	struct:_test_msg_
+header	server.h	/^    PACKET_HEADER           header;$/;"	m	struct:_test_msg2_
+header	server.h	/^    PACKET_HEADER           header;$/;"	m	struct:_test_msg3_
+index	server.h	/^    int 	index;$/;"	m	struct:_trace_list_res_item
+indxNum	server.h	/^	BYTE	indxNum;$/;"	m	struct:_packet_header_
+item	server.h	/^	SVC_CHANNEL_ITEM	item[5];$/;"	m	struct:_packet_service_channel_
+item	server.h	/^	TRACE_LIST_RES_ITEM item[10];$/;"	m	struct:_trace_list_response_
+item	server.h	/^    CHN_STAT_ITEM   item[100];$/;"	m	struct:_packet_channel_statics_
+ln_lbs_block	server_th.cpp	/^int ln_lbs_block = 0; \/\/0:Á¤»ó, 1:ºí·°$/;"	v
+ln_lbs_cnt	server_th.cpp	/^int ln_lbs_cnt = 0;$/;"	v
+lx_ingw_mgr	server_th.cpp	/^INGW_MSG_MANAGER lx_ingw_mgr;$/;"	v
+m_as_clint	ingw_msg_manager.h	/^	char m_as_clint[12];$/;"	m	class:INGW_MSG_MANAGER
+m_seq_cnt	ingw_msg_manager.h	/^	int  m_seq_cnt; \/\/MIN 2015.10.19 Æ¯¹ø$/;"	m	class:INGW_MSG_MANAGER
+main	server.cpp	/^int main(int argc, char **argv)$/;"	f
+main	server_th.cpp	/^int main(int argc, char **argv)$/;"	f
+makeAsSeqKey	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::makeAsSeqKey(char *az_seq_kye)$/;"	f	class:INGW_MSG_MANAGER
+makeSendTime	server.cpp	/^void makeSendTime()$/;"	f
+makeSendTime	server_th.cpp	/^void makeSendTime()$/;"	f
+max	server.h	/^    int 	max;$/;"	m	struct:_trace_list_res_item
+memlevel	server.h	/^	BYTE	memlevel;$/;"	m	struct:_packet_resource_
+msg	server.h	/^	char	msg[255];$/;"	m	struct:_packet_mmc_
+msgCount	server.h	/^	int				msgCount;$/;"	m	struct:_trace_request_
+msgCount	server.h	/^	int				msgCount;$/;"	m	struct:_trace_response_
+readMsg	sp_json.cpp	/^int CJsonUtil::readMsg(char *az_read_msg,char *az_name)$/;"	f	class:CJsonUtil
+readMsgDf	ingw_msg_manager.h	97;"	d
+read_count	server.cpp	/^int read_count=0;$/;"	v
+read_count	server_th.cpp	/^int read_count=0;$/;"	v
+reason	server.h	/^	BYTE	reason;$/;"	m	struct:_overload_reject_
+reserved	server.h	/^	BYTE	reserved;$/;"	m	struct:_packet_header_
+reserved	server.h	/^	BYTE	reserved[2];$/;"	m	struct:_packet_resource_
+responseCode	server.h	/^	unsigned short	responseCode;$/;"	m	struct:_trace_response_
+result	ingw_msg_manager.h	/^        LLONG_INT result;$/;"	m	struct:_ingw_common_body_
+seq	ingw_msg_manager.h	/^	LLONG_INT seq;	$/;"	m	struct:_req_ingw_rerouting_
+seq	ingw_msg_manager.h	/^        LLONG_INT seq;$/;"	m	struct:_ingw_common_body_
+sessionCnt	server.h	/^	int	sessionCnt;$/;"	m	struct:_packet_resource_
+sessionlevel	server.h	/^	BYTE	sessionlevel;$/;"	m	struct:_packet_resource_
+setASClientName	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::setASClientName(char *az_as_name)$/;"	f	class:INGW_MSG_MANAGER
+setBodyMsg	sp_json.cpp	/^void CJsonUtil::setBodyMsg(char *az_obj_buf,char *az_obj_name,int an_type)$/;"	f	class:CJsonUtil
+setBodyMsgDf	ingw_msg_manager.h	86;"	d
+setBodySize	sp_json.cpp	/^void CJsonUtil::setBodySize(char *az_body_size,int an_body_size)$/;"	f	class:CJsonUtil
+setBodySizeDf	ingw_msg_manager.h	88;"	d
+setDelimJson	sp_json.cpp	/^void CJsonUtil::setDelimJson()$/;"	f	class:CJsonUtil
+setDelimJsonDf	ingw_msg_manager.h	96;"	d
+setHeadCliMsg	ingw_msg_manager.h	70;"	d
+setHeadCmdMsg	ingw_msg_manager.h	68;"	d
+setHeadSizeMsg	ingw_msg_manager.h	71;"	d
+setHeadSvcMsg	ingw_msg_manager.h	69;"	d
+setHeaderMsg	sp_json.cpp	/^void CJsonUtil::setHeaderMsg(char *az_msg_buf,char *az_cmd,int az_type)$/;"	f	class:CJsonUtil
+setTotalMsg	sp_json.cpp	/^void CJsonUtil::setTotalMsg(char *az_msg_buf,char *az_body_msg)$/;"	f	class:CJsonUtil
+setTotalMsgDf	ingw_msg_manager.h	87;"	d
+setValueArrayJson	sp_json.cpp	/^void CJsonUtil::setValueArrayJson(char *az_arr_buf,char *az_arr_name,int an_type)$/;"	f	class:CJsonUtil
+setValueArrayJsonDf	ingw_msg_manager.h	91;"	d
+setValueArrayListJson	sp_json.cpp	/^void CJsonUtil::setValueArrayListJson(char *az_arr_buf,char *az_arr_name,char (*az_arr_list)[CTN_MAX_LEN],int an_list_cnt)$/;"	f	class:CJsonUtil
+setValueArrayListJsonDf	ingw_msg_manager.h	92;"	d
+setValueIntJson	sp_json.cpp	/^void CJsonUtil::setValueIntJson(char *az_str_buf,char *az_field_v,int an_value)$/;"	f	class:CJsonUtil
+setValueIntJsonDf	ingw_msg_manager.h	94;"	d
+setValueLLongJson	sp_json.cpp	/^void CJsonUtil::setValueLLongJson(char *az_str_buf,char *az_field_v,LLONG_INT an_value)$/;"	f	class:CJsonUtil
+setValueLLongJsonDf	ingw_msg_manager.h	99;"	d
+setValueObjectJson	sp_json.cpp	/^void CJsonUtil::setValueObjectJson(char *az_obj_buf,char *az_obj_name,int an_type)$/;"	f	class:CJsonUtil
+setValueObjectJsonDf	ingw_msg_manager.h	90;"	d
+setValueStrJson	sp_json.cpp	/^void CJsonUtil::setValueStrJson(char *az_str_buf,char *az_field_v,char *az_value)$/;"	f	class:CJsonUtil
+setValueStrJsonDf	ingw_msg_manager.h	95;"	d
+strLTrim	sp_json.cpp	/^int CJsonUtil::strLTrim(char *az_string,char ac_delim)$/;"	f	class:CJsonUtil
+strLTrimDf	ingw_msg_manager.h	75;"	d
+strRTrim	sp_json.cpp	/^int CJsonUtil::strRTrim(char *az_string,char ac_delim)$/;"	f	class:CJsonUtil
+strRTrimDf	ingw_msg_manager.h	76;"	d
+strTrim	sp_json.cpp	/^int CJsonUtil::strTrim(char *az_string,char ac_delim)$/;"	f	class:CJsonUtil
+strTrimDf	ingw_msg_manager.h	77;"	d
+sts_count	server.cpp	/^int sts_count=0;$/;"	v
+sts_count	server_th.cpp	/^int sts_count=0;$/;"	v
+svc	ingw_msg_manager.h	/^        LLONG_INT svc;$/;"	m	struct:_ingw_common_body_
+svc_name	ingw_msg_manager.h	/^        char svc_name[16];$/;"	m	struct:_ingw_header2_
+svc_name	ingw_msg_manager.h	/^        char svc_name[16];$/;"	m	struct:_ingw_header_
+tableUseAvg	server.h	/^	int	tableUseAvg;$/;"	m	struct:_packet_resource_
+targetDate	server.h	/^    char            targetDate[10];$/;"	m	struct:_chn_stat_item_
+th_work	server_th.cpp	/^void *th_work(void *data)$/;"	f
+tid	ingw_msg_manager.h	/^        LLONG_INT tid;$/;"	m	struct:_ingw_common_body_
+to	server.h	/^	char			to[32];$/;"	m	struct:_trace_request_
+to	server.h	/^	char	to[10];$/;"	m	struct:_packet_req_traffic_
+type	server.h	/^	BYTE	type;$/;"	m	struct:_packet_req_traffic_
+type	server.h	/^	BYTE	type;$/;"	m	struct:_top_req_5_
+type	server.h	/^	unsigned short	type;$/;"	m	struct:_trace_request_
+type	server.h	/^	unsigned short	type;$/;"	m	struct:_trace_response_
+~CJsonUtil	sp_json.cpp	/^CJsonUtil::~CJsonUtil()$/;"	f	class:CJsonUtil
+~INGW_MSG_MANAGER	ingw_msg_manager.cpp	/^INGW_MSG_MANAGER::~INGW_MSG_MANAGER()$/;"	f	class:INGW_MSG_MANAGER

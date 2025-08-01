@@ -1,0 +1,260 @@
+gcc -DOAPI_MODE -DSELF_TEST -c -g -DLINUX -DMULTI_THREAD -DDEBUG DGM_main.cpp -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s [=14F>[=13F>[=12F>[32m DGM_main.cpp [36m compile done! [1m[0mu		
+gcc -DOAPI_MODE -DSELF_TEST  -c -g -DLINUX -DMULTI_THREAD -DDEBUG DGM_OA_send.cpp  -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s[32m DGM_OA_send.cpp [36m compile done! [1m[0mu	
+gcc -DOAPI_MODE -DSELF_TEST  -c -g -DLINUX -DMULTI_THREAD -DDEBUG DGM_OA_lib.cpp  -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s[32m DGM_OA_lib.cpp [36m compile done! [1m[0mu	
+gcc -DOAPI_MODE -DSELF_TEST  -c -g -DLINUX -DMULTI_THREAD -DDEBUG DGM_OA_recv.cpp  -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s[32m DGM_OA_recv.cpp [36m compile done! [1m[0mu	
+gcc -DOAPI_MODE -DSELF_TEST  -c -g -DLINUX -DMULTI_THREAD -DDEBUG DGM_OA_main.cpp  -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s[32m DGM_OA_main.cpp [36m compile done! [1m[0mu	
+gcc  -c -g -DLINUX -DMULTI_THREAD -DDEBUG sh_avp.cpp -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s [=14F>[=13F>[=12F>[32m sh_avp.cpp [36m compile done! [1m[0mu		
+gcc  -c -g -DLINUX -DMULTI_THREAD -DDEBUG sh_message.cpp -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s [=14F>[=13F>[=12F>[32m sh_message.cpp [36m compile done! [1m[0mu		
+gcc  -c -g -DLINUX -DMULTI_THREAD -DDEBUG sh_DWR.cpp -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s [=14F>[=13F>[=12F>[32m sh_DWR.cpp [36m compile done! [1m[0mu		
+gcc  -c -g -DLINUX -DMULTI_THREAD -DDEBUG sh_DWA.cpp -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s [=14F>[=13F>[=12F>[32m sh_DWA.cpp [36m compile done! [1m[0mu		
+gcc  -c -g -DLINUX -DMULTI_THREAD -DDEBUG sh_CER.cpp -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s [=14F>[=13F>[=12F>[32m sh_CER.cpp [36m compile done! [1m[0mu		
+gcc  -c -g -DLINUX -DMULTI_THREAD -DDEBUG sh_UDR.cpp -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s [=14F>[=13F>[=12F>[32m sh_UDR.cpp [36m compile done! [1m[0mu		
+gcc  -c -g -DLINUX -DMULTI_THREAD -DDEBUG sh_UDA.cpp -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s [=14F>[=13F>[=12F>[32m sh_UDA.cpp [36m compile done! [1m[0mu		
+gcc  -c -g -DLINUX -DMULTI_THREAD -DDEBUG sh_manager.cpp -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s [=14F>[=13F>[=12F>[32m sh_manager.cpp [36m compile done! [1m[0mu		
+gcc -c -g -DLINUX -DMULTI_THREAD -DDEBUG vn_manager.cpp -I../../include -I/home/mcpas/inc/
+		s [=14F>[=13F>[=12F>[32m vn_manager.cpp [36m compile done! [1m[0mu		
+gcc -c -g -DLINUX -DMULTI_THREAD -DDEBUG rn_manager.cpp -I../../include -I/home/mcpas/inc/
+		s [=14F>[=13F>[=12F>[32m rn_manager.cpp [36m compile done! [1m[0mu		
+gcc -c -g -DLINUX -DMULTI_THREAD -DDEBUG sm_manager.cpp -I../../include -I/home/mcpas/inc/
+		s [=14F>[=13F>[=12F>[32m sm_manager.cpp [36m compile done! [1m[0mu		
+gcc -c -g -DLINUX -DMULTI_THREAD -DDEBUG rg_manager.cpp -I../../include -I/home/mcpas/inc/
+		s [=14F>[=13F>[=12F>[32m rg_manager.cpp [36m compile done! [1m[0mu		
+gcc -c -g -DLINUX -DMULTI_THREAD -DDEBUG plugind_manager.cpp -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s [=14F>[=13F>[=12F>[32m plugind_manager.cpp [36m compile done! [1m[0mu		
+gcc -c -g -DLINUX -DMULTI_THREAD -DDEBUG plugind_parser.cpp -I../../include -I/home/mcpas/inc/ -DSRP_MODE -DRG_MODE -DHDH_MODE -DMCTS_MODE -DMMRI_MODE -DLS_MODE -DRN_MODE -DSM_MODE -DIPHONE_MODE -DCM_MODE
+		s [=14F>[=13F>[=12F>[32m plugind_parser.cpp [36m compile done! [1m[0mu		
+gcc -c -g -DLINUX -DMULTI_THREAD -DDEBUG srm_msg.cpp -I../../include -I/home/mcpas/inc/
+		s [=14F>[=13F>[=12F>[32m srm_msg.cpp [36m compile done! [1m[0mu		
+gcc -g -o DGM_main.o DGM_OA_send.o DGM_OA_lib.o DGM_OA_recv.o DGM_OA_main.o sh_avp.o sh_message.o sh_DWR.o sh_DWA.o sh_CER.o sh_UDR.o sh_UDA.o sh_manager.o vn_manager.o rn_manager.o sm_manager.o rg_manager.o plugind_manager.o plugind_parser.o srm_msg.o -lm -lnsl -lstdc++ -lpthread -lrt -lresolv -L/home/godrm/work/lib/obj -lnet -lthread -lcfg -L/home/mcpas/lib -lbtxbus3 -lssl -lcrypto
+/usr/lib/gcc-lib/i386-redhat-linux/3.2.3/../../../crt1.o(.text+0x18): In function `_start':
+: undefined reference to `main'
+DGM_OA_main.o(.text+0xbca): In function `check_request_line(sFIELD*)':
+/home/godrm/work/DGM/SMCHO/DGM_OA_main.cpp:273: undefined reference to `logprintf'
+DGM_OA_main.o(.text+0x1244): In function `read_message_from_socket(int)':
+/home/godrm/work/DGM/SMCHO/DGM_OA_main.cpp:500: undefined reference to `logprintf'
+DGM_OA_main.o(.text+0x1337):/home/godrm/work/DGM/SMCHO/DGM_OA_main.cpp:517: undefined reference to `logprintf'
+DGM_OA_main.o(.text+0x1442): In function `OAPI_main()':
+/home/godrm/work/DGM/SMCHO/DGM_OA_main.cpp:579: undefined reference to `logprintf'
+DGM_OA_main.o(.text+0x1482):/home/godrm/work/DGM/SMCHO/DGM_OA_main.cpp:590: undefined reference to `logprintf'
+DGM_OA_main.o(.text+0x152e):/home/godrm/work/DGM/SMCHO/DGM_OA_main.cpp:608: more undefined references to `logprintf' follow
+sh_manager.o(.text+0xa1): In function `SH_MANAGER::thread()':
+/home/godrm/work/DGM/SMCHO/sh_manager.cpp:78: undefined reference to `g_bConnected'
+sh_manager.o(.text+0xaa):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:78: undefined reference to `g_bProcess'
+sh_manager.o(.text+0x192):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:96: undefined reference to `g_bProcess'
+sh_manager.o(.text+0x1d5):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:100: undefined reference to `logprintf'
+sh_manager.o(.text+0x1ef):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:102: undefined reference to `g_bConnected'
+sh_manager.o(.text+0x26d):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:112: undefined reference to `logprintf'
+sh_manager.o(.text+0x3c0):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:126: undefined reference to `logprintf'
+sh_manager.o(.text+0x507): In function `SH_MANAGER::SendMessage(SH_MESSAGE*, char*)':
+/home/godrm/work/DGM/SMCHO/sh_manager.cpp:178: undefined reference to `g_bProcess'
+sh_manager.o(.text+0x530):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:181: undefined reference to `g_bProcess'
+sh_manager.o(.text+0x5c4):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:201: undefined reference to `logprintf'
+sh_manager.o(.text+0x607):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:203: undefined reference to `logprintf'
+sh_manager.o(.text+0x62b):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:208: undefined reference to `logprintf'
+sh_manager.o(.text+0x6a9):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:217: undefined reference to `logprintf'
+sh_manager.o(.text+0x6c3):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:220: undefined reference to `g_bConnected'
+sh_manager.o(.text+0x771):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:233: undefined reference to `logprintf'
+sh_manager.o(.text+0x78b):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:236: undefined reference to `g_bConnected'
+sh_manager.o(.text+0x813):/home/godrm/work/DGM/SMCHO/sh_manager.cpp:255: undefined reference to `g_bProcess'
+vn_manager.o(.text+0x565): In function `VN_MANAGER::InitSocket()':
+/home/godrm/work/DGM/SMCHO/vn_manager.cpp:60: undefined reference to `logprintf'
+vn_manager.o(.text+0x5a1):/home/godrm/work/DGM/SMCHO/vn_manager.cpp:65: undefined reference to `logprintf'
+vn_manager.o(.text+0x5c9):/home/godrm/work/DGM/SMCHO/vn_manager.cpp:73: undefined reference to `logprintf'
+vn_manager.o(.text+0x663): In function `VN_MANAGER::Init(char*, int, char, char*, char*, int, int, unsigned char)':
+/home/godrm/work/DGM/SMCHO/vn_manager.cpp:88: undefined reference to `logprintf'
+vn_manager.o(.text+0x772):/home/godrm/work/DGM/SMCHO/vn_manager.cpp:102: undefined reference to `logprintf'
+vn_manager.o(.text+0x793):/home/godrm/work/DGM/SMCHO/vn_manager.cpp:110: more undefined references to `logprintf' follow
+rn_manager.o(.text+0x621): In function `RN_MANAGER::InitSocket()':
+/home/godrm/work/DGM/SMCHO/rn_manager.cpp:118: undefined reference to `g_nSelfId'
+rn_manager.o(.text+0x64f):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:122: undefined reference to `g_nSelfId'
+rn_manager.o(.text+0x694):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:128: undefined reference to `logprintf'
+rn_manager.o(.text+0x6dd):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:136: undefined reference to `logprintf'
+rn_manager.o(.text+0x7a1): In function `RN_MANAGER::Init(char*, int, char, char*, char*, int, int, unsigned char, int, int)':
+/home/godrm/work/DGM/SMCHO/rn_manager.cpp:154: undefined reference to `logprintf'
+rn_manager.o(.text+0x900):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:171: undefined reference to `logprintf'
+rn_manager.o(.text+0x921): In function `RN_MANAGER::SendMessage(char*, char*)':
+/home/godrm/work/DGM/SMCHO/rn_manager.cpp:179: undefined reference to `logprintf'
+rn_manager.o(.text+0x93f):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:182: more undefined references to `logprintf' follow
+rn_manager.o(.text+0xbe7): In function `RN_MANAGER::Dispatch_Thread()':
+/home/godrm/work/DGM/SMCHO/rn_manager.cpp:250: undefined reference to `localSleep'
+rn_manager.o(.text+0xc09): In function `RN_MANAGER::Select_Thread()':
+/home/godrm/work/DGM/SMCHO/rn_manager.cpp:262: undefined reference to `logprintf'
+rn_manager.o(.text+0xda1): In function `RN_MANAGER::Timer_Thread()':
+/home/godrm/work/DGM/SMCHO/rn_manager.cpp:310: undefined reference to `logprintf'
+rn_manager.o(.text+0xe4d):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:328: undefined reference to `logprintf'
+rn_manager.o(.text+0xe7a):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:332: undefined reference to `logprintf'
+rn_manager.o(.text+0xee7):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:340: undefined reference to `logprintf'
+rn_manager.o(.text+0xfaa):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:373: more undefined references to `logprintf' follow
+rn_manager.o(.text+0x187f): In function `RN_MANAGER::RecvAck()':
+/home/godrm/work/DGM/SMCHO/rn_manager.cpp:556: undefined reference to `g_nSelfId'
+rn_manager.o(.text+0x18b3):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:560: undefined reference to `g_nSelfId'
+rn_manager.o(.text+0x191f):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:567: undefined reference to `logprintf'
+rn_manager.o(.text+0x1973):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:575: undefined reference to `logprintf'
+rn_manager.o(.text+0x1b19):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:598: undefined reference to `logprintf'
+rn_manager.o(.text+0x1b42):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:602: undefined reference to `logprintf'
+rn_manager.o(.text+0x1b59):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:605: undefined reference to `logprintf'
+rn_manager.o(.text+0x1b6b):/home/godrm/work/DGM/SMCHO/rn_manager.cpp:608: more undefined references to `logprintf' follow
+sm_manager.o(.text+0x99e): In function `SM_MANAGER::InitSocket(int)':
+/home/godrm/work/DGM/SMCHO/sm_manager.cpp:198: undefined reference to `g_nSelfId'
+sm_manager.o(.text+0x9cc):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:202: undefined reference to `g_nSelfId'
+sm_manager.o(.text+0xa5f):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:218: undefined reference to `logprintf'
+sm_manager.o(.text+0xb02):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:235: undefined reference to `logprintf'
+sm_manager.o(.text+0xb54):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:241: undefined reference to `logprintf'
+sm_manager.o(.text+0xbb4):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:250: undefined reference to `g_nSelfId'
+sm_manager.o(.text+0xbe2):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:254: undefined reference to `g_nSelfId'
+sm_manager.o(.text+0xc4d):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:268: undefined reference to `logprintf'
+sm_manager.o(.text+0xce4):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:282: undefined reference to `logprintf'
+sm_manager.o(.text+0xd0d): In function `SM_MANAGER::Init(char*, char*, int, char*, char*, char*, char*, char*, int, int, int, unsigned char, int, int)':
+/home/godrm/work/DGM/SMCHO/sm_manager.cpp:291: undefined reference to `logprintf'
+sm_manager.o(.text+0xeaf):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:310: undefined reference to `logprintf'
+sm_manager.o(.text+0xed3): In function `SM_MANAGER::SendMessage(char*, char*, char*, char*, char*, char*)':
+/home/godrm/work/DGM/SMCHO/sm_manager.cpp:320: undefined reference to `logprintf'
+sm_manager.o(.text+0x11fc):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:354: more undefined references to `logprintf' follow
+sm_manager.o(.text+0x18be): In function `SM_MANAGER::Dispatch_Thread()':
+/home/godrm/work/DGM/SMCHO/sm_manager.cpp:495: undefined reference to `localSleep'
+sm_manager.o(.text+0x1902): In function `SM_MANAGER::Select_Thread()':
+/home/godrm/work/DGM/SMCHO/sm_manager.cpp:511: undefined reference to `logprintf'
+sm_manager.o(.text+0x1acb):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:542: undefined reference to `logprintf'
+sm_manager.o(.text+0x1b60):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:562: undefined reference to `logprintf'
+sm_manager.o(.text+0x1ba7):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:574: undefined reference to `logprintf'
+sm_manager.o(.text+0x1c11):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:583: undefined reference to `logprintf'
+sm_manager.o(.text+0x1c49):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:593: more undefined references to `logprintf' follow
+sm_manager.o(.text+0x1f46): In function `SM_MANAGER::SendMsg()':
+/home/godrm/work/DGM/SMCHO/sm_manager.cpp:675: undefined reference to `g_stsBind_Req'
+sm_manager.o(.text+0x1f65):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:676: undefined reference to `logprintf'
+sm_manager.o(.text+0x201a):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:689: undefined reference to `g_stsBind_Req'
+sm_manager.o(.text+0x2039):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:690: undefined reference to `logprintf'
+sm_manager.o(.text+0x20b4):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:697: undefined reference to `logprintf'
+sm_manager.o(.text+0x21d3):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:708: undefined reference to `logprintf'
+sm_manager.o(.text+0x21e7):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:711: undefined reference to `logprintf'
+sm_manager.o(.text+0x227e):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:723: undefined reference to `logprintf'
+sm_manager.o(.text+0x239d):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:734: more undefined references to `logprintf' follow
+sm_manager.o(.text+0x253e): In function `SM_MANAGER::SendMsg()':
+/home/godrm/work/DGM/SMCHO/sm_manager.cpp:769: undefined reference to `g_nASId'
+sm_manager.o(.text+0x2566):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:770: undefined reference to `send_sql'
+sm_manager.o(.text+0x25c1):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:776: undefined reference to `g_stsDeliver_Req'
+sm_manager.o(.text+0x25f4):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:777: undefined reference to `logprintf'
+sm_manager.o(.text+0x267a):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:790: undefined reference to `logprintf'
+sm_manager.o(.text+0x26be): In function `SM_MANAGER::Event_Dispatch(int, short)':
+/home/godrm/work/DGM/SMCHO/sm_manager.cpp:796: undefined reference to `logprintf'
+sm_manager.o(.text+0x2704):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:802: undefined reference to `logprintf'
+sm_manager.o(.text+0x27b2):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:828: undefined reference to `logprintf'
+sm_manager.o(.text+0x2805):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:845: more undefined references to `logprintf' follow
+sm_manager.o(.text+0x2a04): In function `SM_MANAGER::SendCDR(_ISMC_REPORT*)':
+/home/godrm/work/DGM/SMCHO/sm_manager.cpp:871: undefined reference to `g_nASId'
+sm_manager.o(.text+0x2a32):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:872: undefined reference to `send_sql'
+sm_manager.o(.text+0x2a5c):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:877: undefined reference to `logprintf'
+sm_manager.o(.text+0x2b64):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:884: undefined reference to `logprintf'
+sm_manager.o(.text+0x2db8):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:892: undefined reference to `logprintf'
+sm_manager.o(.text+0x2dfc):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:898: undefined reference to `logprintf'
+sm_manager.o(.text+0x2f0c):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:912: undefined reference to `logprintf'
+sm_manager.o(.text+0x2f72):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:917: more undefined references to `logprintf' follow
+sm_manager.o(.text+0x3899): In function `SM_MANAGER::RecvAck(int)':
+/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1050: undefined reference to `g_stsReport_Success'
+sm_manager.o(.text+0x38a1):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1053: undefined reference to `g_stsReport_Invalid'
+sm_manager.o(.text+0x38a9):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1056: undefined reference to `g_stsReport_Poweroff'
+sm_manager.o(.text+0x38b1):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1059: undefined reference to `g_stsReport_Hidden'
+sm_manager.o(.text+0x38b9):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1062: undefined reference to `g_stsReport_TermFull'
+sm_manager.o(.text+0x38c1):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1065: undefined reference to `g_stsReport_Etc'
+sm_manager.o(.text+0x38e4):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1069: undefined reference to `logprintf'
+sm_manager.o(.text+0x38f6):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1070: undefined reference to `logprintf'
+sm_manager.o(.text+0x3975):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1078: undefined reference to `logprintf'
+sm_manager.o(.text+0x39c4):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1088: undefined reference to `g_nSelfId'
+sm_manager.o(.text+0x39f8):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1092: undefined reference to `g_nSelfId'
+sm_manager.o(.text+0x3a43):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1098: undefined reference to `g_stsBind_Success'
+sm_manager.o(.text+0x3a66):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1103: undefined reference to `g_stsBind_Fail'
+sm_manager.o(.text+0x3aa3):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1110: undefined reference to `logprintf'
+sm_manager.o(.text+0x3af2):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1120: undefined reference to `g_nSelfId'
+sm_manager.o(.text+0x3b26):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1124: undefined reference to `g_nSelfId'
+sm_manager.o(.text+0x3b71):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1130: undefined reference to `g_stsBind_Success'
+sm_manager.o(.text+0x3b94):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1135: undefined reference to `g_stsBind_Fail'
+sm_manager.o(.text+0x3c05):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1144: undefined reference to `logprintf'
+sm_manager.o(.text+0x3c91):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1161: undefined reference to `logprintf'
+sm_manager.o(.text+0x3cb2):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1164: undefined reference to `g_stsDeliver_Success'
+sm_manager.o(.text+0x3cba):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1166: undefined reference to `g_stsDeliver_Fail'
+sm_manager.o(.text+0x3ce6):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1171: undefined reference to `g_nASId'
+sm_manager.o(.text+0x3d11):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1172: undefined reference to `send_sql'
+sm_manager.o(.text+0x3d30):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1178: undefined reference to `logprintf'
+sm_manager.o(.text+0x3e07):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1190: undefined reference to `logprintf'
+sm_manager.o(.text+0x3e1e):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1193: undefined reference to `logprintf'
+sm_manager.o(.text+0x3e5d):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1198: undefined reference to `logprintf'
+sm_manager.o(.text+0x3f5a):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1214: undefined reference to `logprintf'
+sm_manager.o(.text+0x3f71):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1217: more undefined references to `logprintf' follow
+sm_manager.o(.text+0x4121): In function `SM_MANAGER::ResetConnection(int)':
+/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1257: undefined reference to `g_nSelfId'
+sm_manager.o(.text+0x4155):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1261: undefined reference to `g_nSelfId'
+sm_manager.o(.text+0x426d):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1278: undefined reference to `logprintf'
+sm_manager.o(.text+0x432f):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1293: undefined reference to `logprintf'
+sm_manager.o(.text+0x4356): In function `SM_MANAGER::RecvFail()':
+/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1304: undefined reference to `logprintf'
+sm_manager.o(.text+0x43c3):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1314: undefined reference to `logprintf'
+sm_manager.o(.text+0x43e4): In function `SM_MANAGER::SendAlive()':
+/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1320: undefined reference to `logprintf'
+sm_manager.o(.text+0x4451):/home/godrm/work/DGM/SMCHO/sm_manager.cpp:1327: more undefined references to `logprintf' follow
+rg_manager.o(.text+0x64d): In function `RG_MANAGER::InitSocket()':
+/home/godrm/work/DGM/SMCHO/rg_manager.cpp:155: undefined reference to `g_nSelfId'
+rg_manager.o(.text+0x67b):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:159: undefined reference to `g_nSelfId'
+rg_manager.o(.text+0x6c0):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:165: undefined reference to `logprintf'
+rg_manager.o(.text+0x709):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:173: undefined reference to `logprintf'
+rg_manager.o(.text+0x76f):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:182: undefined reference to `g_nSelfId'
+rg_manager.o(.text+0x79d):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:186: undefined reference to `g_nSelfId'
+rg_manager.o(.text+0x7fa):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:194: undefined reference to `logprintf'
+rg_manager.o(.text+0x80c):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:196: undefined reference to `logprintf'
+rg_manager.o(.text+0x83f): In function `RG_MANAGER::Init(char*, int, int, int, unsigned char, int, int, char*)':
+/home/godrm/work/DGM/SMCHO/rg_manager.cpp:204: undefined reference to `logprintf'
+rg_manager.o(.text+0x991):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:222: undefined reference to `logprintf'
+rg_manager.o(.text+0x9b1): In function `RG_MANAGER::SendMessage(char*, char*, char*, char*, char*)':
+/home/godrm/work/DGM/SMCHO/rg_manager.cpp:230: undefined reference to `logprintf'
+rg_manager.o(.text+0x9cf):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:233: more undefined references to `logprintf' follow
+rg_manager.o(.text+0xca0): In function `RG_MANAGER::Dispatch_Thread()':
+/home/godrm/work/DGM/SMCHO/rg_manager.cpp:305: undefined reference to `localSleep'
+rg_manager.o(.text+0xccb): In function `RG_MANAGER::Select_Thread()':
+/home/godrm/work/DGM/SMCHO/rg_manager.cpp:320: undefined reference to `logprintf'
+rg_manager.o(.text+0xd19):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:330: undefined reference to `logprintf'
+rg_manager.o(.text+0xdb0):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:339: undefined reference to `logprintf'
+rg_manager.o(.text+0xe1a):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:345: undefined reference to `logprintf'
+rg_manager.o(.text+0xe68):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:354: undefined reference to `logprintf'
+rg_manager.o(.text+0xebc):/home/godrm/work/DGM/SMCHO/rg_manager.cpp:361: more undefined references to `logprintf' follow
+plugind_manager.o(.text+0x1b0): In function `PLUGIND_MANAGER::Init(char*, int, char*)':
+/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:67: undefined reference to `g_nHA_State'
+plugind_manager.o(.text+0x1eb):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:72: undefined reference to `logprintf'
+plugind_manager.o(.text+0x219): In function `PLUGIND_MANAGER::InitSocket()':
+/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:81: undefined reference to `logprintf'
+plugind_manager.o(.text+0x25b):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:85: undefined reference to `logprintf'
+plugind_manager.o(.text+0x296):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:92: undefined reference to `g_nSelfId'
+plugind_manager.o(.text+0x2c4):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:96: undefined reference to `g_nSelfId'
+plugind_manager.o(.text+0x309):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:102: undefined reference to `logprintf'
+plugind_manager.o(.text+0x345):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:110: undefined reference to `logprintf'
+plugind_manager.o(.text+0x38f):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:119: undefined reference to `g_nSelfId'
+plugind_manager.o(.text+0x3bd):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:123: undefined reference to `g_nSelfId'
+plugind_manager.o(.text+0x41a):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:131: undefined reference to `logprintf'
+plugind_manager.o(.text+0x42c):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:133: undefined reference to `logprintf'
+plugind_manager.o(.text+0x47f): In function `PLUGIND_MANAGER::ResetConnection()':
+/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:149: undefined reference to `logprintf'
+plugind_manager.o(.text+0x49f):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:154: undefined reference to `g_nHA_State'
+plugind_manager.o(.text+0x4c4):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:157: undefined reference to `logprintf'
+plugind_manager.o(.text+0x707): In function `PLUGIND_MANAGER::Select_Thread()':
+/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:219: undefined reference to `logprintf'
+plugind_manager.o(.text+0x710):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:222: undefined reference to `g_nHA_State'
+plugind_manager.o(.text+0x739):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:227: undefined reference to `logprintf'
+plugind_manager.o(.text+0x7e9):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:245: undefined reference to `logprintf'
+plugind_manager.o(.text+0x850):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:250: undefined reference to `logprintf'
+plugind_manager.o(.text+0x91f): In function `PLUGIND_MANAGER::RecvMsg()':
+/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:280: undefined reference to `logprintf'
+plugind_manager.o(.text+0x942):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:284: undefined reference to `logprintf'
+plugind_manager.o(.text+0x966):/home/godrm/work/DGM/SMCHO/plugind_manager.cpp:287: more undefined references to `logprintf' follow
+collect2: ld returned 1 exit status
+make: *** [DGM.exe] Error 1

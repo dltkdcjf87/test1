@@ -1,0 +1,151 @@
+// SSL 
+#include <openssl/ssl.h>
+#include <errno.h>
+#include <sys/types.h>
+
+// Socket
+#ifdef _WIN32 
+#include <winsock2.h>
+#elif __GNUC__ 
+#include <sys/socket.h>
+#include <netinet/in.h>
+#include <netinet/tcp.h>
+#include <netdb.h>
+#endif 
+#include <fcntl.h>
+#include <signal.h>
+#include <string.h>
+
+#define HOST		"gateway.sandbox.push.apple.com:2195"
+#define KEYFILE		"../../../certificate/cert.pem"
+#define CALIST		"../../../certificate/ca.pem"
+#define PASSWORD	"pass00"
+
+#define TOKEN_LENGTH 	32
+#define MAX_PAYLOAD	256
+
+unsigned char msg[]= "{\"aps\" : { \"alert\" : \"전화가 왔습니다.\" , \"badge\" : 1 , \"sound\" : \"test.caf\" }, \"action\" : \"%s\",\"cid\" : \"%s\",\"channelid\" : \"%d\",\"boardid\" : \"%d\",\"asid\" : \"%d\"}";
+unsigned char msg[]="{\"aps\" : { \"alert\" : \"전화가 왔습니다.\" , \"badge\" : 1 , \"sound\" : \"test.caf\" }, \"action\" : \"sendcid\",\"cid\" : \"01020316360\",\"channelid\" : \"1234\",\"boardid\" : \"0\",\"asid\" : \"0\"}";
+
+unsigned char token[32]={
+0x3d,0x20,0xcf,0xd1,0xba,0xa4,0xf5,0x19,
+0x78,0x02,0x93,0xe3,0x7d,0xae,0x9c,0x47,
+0x60,0x7d,0x1e,0x15,0x19,0xe7,0x37,0x83,
+0x05,0x57,0xad,0x6c,0xa4,0x5a,0xf6,0x8a,
+};
+
+static int password_cb(char *buf,int num,int rwflag,void *userdata);
+
+#ifdef _WIN32 
+#pragma pack(1)
+#endif 
+typedef struct {
+	unsigned char cmd;
+	unsigned short token_length;
+	unsigned char token[TOKEN_LENGTH];
+	unsigned short payload_length;
+	unsigned char payload[MAX_PAYLOAD];
+	// 여기부터는 편의를 위한 정보
+	unsigned int activeLength;
+} 
+#ifdef __GNUC__ 
+__attribute__((__packed__))
+#endif
+PACKET;
+
+
+int main (int argc, char * const argv[]) {
+
+	BIO *sbio;
+	SSL * ssl;
+	SSL_CTX * ctx;
+	PACKET toSend;
+	int ret;
+	
+	// OpenSSL 초기화
+	SSL_load_error_strings();
+	ERR_load_BIO_strings();
+	OpenSSL_add_all_algorithms();
+#ifdef SSLeay_add_all_algorithms
+	SSLeay_add_all_algorithms();
+	SSLeay_add_ssl_algorithms();
+#endif 	
+	// SSL 컨텍스트 생성
+	ctx = SSL_CTX_new(SSLv23_client_method());
+	if(ctx == NULL)
+	{
+		fprintf(stderr,"Failed to create context\n");
+		return 1;
+	}
+
+    // 푸쉬서버에게 보낼 클라이언트 인증서를 로드함 
+    if(!(SSL_CTX_use_certificate_chain_file(ctx,KEYFILE))) {
+		SSL_CTX_free(ctx);
+		fprintf(stderr,"Can't load certificate chain file\n");
+		return 1;
+	}
+
+	SSL_CTX_set_default_passwd_cb(ctx,password_cb);	
+	if(!(SSL_CTX_use_PrivateKey_file(ctx,KEYFILE,SSL_FILETYPE_PEM))) 
+	{
+		SSL_CTX_free(ctx);
+		fprintf(stderr,"Failed to set to use private key file\n");
+		return 2;
+	}
+	
+	// 서버 인증서를 검사할 CA 목록 
+	if(!(SSL_CTX_load_verify_locations(ctx,CALIST,0))) {
+		fprintf(stderr, "Failed to locate CA list\n");
+	}
+	
+	sbio = BIO_new_ssl_connect(ctx);
+	BIO_get_ssl(sbio, &ssl);
+	SSL_set_mode(ssl, SSL_MODE_AUTO_RETRY);
+	BIO_set_conn_hostname(sbio, HOST);
+
+	// 푸쉬서버로 연결 
+	if(BIO_do_connect(sbio) <= 0)
+	{
+		fprintf(stderr,"failed to connect\n");
+		SSL_CTX_free(ctx);
+		return 4;
+	}
+		
+	// 연결 결과 확인
+	ret = SSL_get_verify_result(ssl);
+	if(ret!=X509_V_OK) {
+		fprintf(stderr,"Failed to verify. (%d)\n",ret);
+	}
+	
+	// 보낼 메시지 구성
+	toSend.cmd = 0;
+	toSend.token_length = TOKEN_LENGTH;
+	memcpy(toSend.token,token,TOKEN_LENGTH);
+	toSend.payload_length = strlen((char*)msg);
+	memcpy(toSend.payload, msg, toSend.payload_length);
+	toSend.activeLength = toSend.token_length + toSend.payload_length + 5;
+	
+	// 엔디언 변환
+	toSend.token_length = htons(toSend.token_length);
+	toSend.payload_length = htons(toSend.payload_length);
+	{
+		int nWrite = BIO_write(sbio,&toSend,toSend.activeLength);
+		if (nWrite != toSend.activeLength) {
+			printf("Failed to send packet.\n");
+		} else {
+			printf("Packet have been sent successfully!\n");
+		}
+	}
+	SSL_CTX_free(ctx);
+    return 0;
+}
+
+static int password_cb(char *buf,int num,int rwflag,void *userdata)
+{
+	static char* passwd = PASSWORD;
+    if(num<(int)strlen(passwd)+1)
+		return 0;
+	
+    strcpy(buf,passwd);
+    return(strlen(passwd));
+}

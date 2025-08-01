@@ -1,0 +1,65 @@
+
+enum {
+	RN_BIND =1, RN_BIND_ACK,
+	RN_QUERY, RN_QUERY_ACK,
+	RN_MUL_QUERY, RN_MUL_QUERY_ACK,
+	RN_PINGPONG, RN_PINGPONG_ACK,
+	RN_REL, RN_REL_ACK,
+	RN_ERRREP, RN_ERRREP_ACK
+};
+
+enum {
+	E_OK = 0x00, E_SYSFAIL, E_BIND_FAIL, E_FORMAT_ERR, E_NOT_BIND,
+	E_DB_NO_SUBSCRIBER, E_OVER_QUERY, E_DONGBO_MAX_OVER, E_PING_TIME_OVER,
+	E_ETC = 0x99
+};
+
+typedef struct _RNSP_HDR
+{
+	int MSGTYPE;
+	int SID;
+	int TS;
+	int TID;
+	int MSGLEN;
+} RNSP_HDR;
+
+typedef struct _RNSP_BIND
+{
+	RNSP_HDR HDR;
+	char ID[16];
+	char PWD[16];
+} RNSP_BIND;
+
+typedef struct _RNSP_BIND_ACK
+{
+	RNSP_HDR HDR;
+	int RESULT;
+} RNSP_BIND_ACK;
+
+typedef struct _RNSP_QUERY
+{
+	RNSP_HDR HDR;
+	char DESTADDR[12];
+} RNSP_QUERY;
+
+typedef struct _RNSP_QUERY_ACK
+{
+	RNSP_HDR HDR;
+	int RESULT;
+	char RN[12];
+} RNSP_QUERY_ACK;
+
+typedef struct _RNSP_MUL_QUERY_ACK
+{
+	RNSP_HDR HDR;
+	int RESULT;
+	int ADDR_COUNT;
+	char *RN_LIST;
+} RNSP_MUL_QUERY_ACK;
+
+typedef struct _RNSP_ERRREP
+{
+	RNSP_HDR HDR;
+	int RESULT;
+} RNSP_ERRREP;
+

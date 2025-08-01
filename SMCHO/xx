@@ -1,0 +1,19 @@
+
+#ifndef TRUE
+#   define  TRUE    1
+#endif
+
+#ifndef FALSE
+#   define  FALSE   0
+#endif
+
+#   define logout       logprintf
+
+#   define LOG_LV1      DEBUG_LEVEL1,
+#   define LOG_LV2      DEBUG_LEVEL2,
+#   define LOG_LV3      DEBUG_LEVEL3,
+#   define LOG_ERR      DEBUG_ERROR,
+#   define LOG_INFO     DEBUG_INFO,
+#define	Log_DB_Error()      logout(LOG_ERR "OA::DB[%d] Code = %s, Str = %s\n", __LINE__, sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc)
+
+

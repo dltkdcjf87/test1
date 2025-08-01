@@ -1,0 +1,290 @@
+/*****************************************************************
+******************************************************************
+**
+**  FILE : DGM_OA_db.pc
+**
+******************************************************************
+******************************************************************
+BLOCK          : DGM
+SUBSYSTEM      : 
+SOR-NAME       : 
+VERSION        : V?.0
+DATE           : 2011/11/01
+AUTHOR         : SEUNG-MO, CHO
+HISTORY        : 
+PROCESS(TASK)  :
+PROCEDURES     : 
+DESCRIPTION    : 오라클 데이타 베이스 관련 Procedure
+REMARKS        : 
+*end*************************************************************/
+
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+#include <time.h>
+#include <pthread.h>
+#include <stdarg.h>
+#include <time.h>
+
+#include <sqlca.h>
+#include <sqlda.h>
+#include <sqlcpr.h>
+
+#include "DGM_OA_db.h"
+
+int	is_db_connect;
+
+pthread_mutex_t mu_db = PTHREAD_MUTEX_INITIALIZER;
+
+EXEC SQL BEGIN DECLARE SECTION; 
+	VARCHAR RemoteSessionName[32];
+	VARCHAR ora_dsn[32];
+EXEC SQL END DECLARE SECTION; 
+
+void OA_DB_init(void)
+{
+    strcpy((char *)RemoteSessionName.arr, "OraRemoteForOpenAPI");
+	RemoteSessionName.len = strlen((char *)RemoteSessionName.arr);
+
+    strcpy((char *)ora_dsn.arr, "emsuser/emsuser@ORCLEMS");
+	ora_dsn.len = strlen((char *)ora_dsn.arr);
+}
+
+void SQL_Error(int L, char *msg)
+{
+    pthread_mutex_unlock(&mu_db);
+
+    logout(LOG_ERR "OA::DB[%d] [%s, %s] Msg = %s\n", L, sqlca.sqlcode, sqlca.sqlerrm.sqlerrmc, msg);
+
+    EXEC SQL ROLLBACK WORK RELEASE;
+    is_db_connect = 0;
+
+    // FIXME: check error type...
+}
+
+int OpenDatabase(void)
+{	
+    EXEC SQL AT :RemoteSessionName CONNECT :ora_dsn;
+    
+    if(sqlca.sqlcode < 0)
+    {
+        Log_DB_Error();
+        is_db_connect = FALSE;
+        return(FALSE);
+    }
+
+    is_db_connect = TRUE;
+    return(TRUE);
+}
+
+void CloseDatabase(void)
+{
+    is_db_connect = FALSE;
+
+    EXEC SQL WHENEVER SQLERROR DO SQL_Error(__LINE__, "CloseDatabase() error");
+    EXEC SQL COMMIT WORK RELEASE;
+}
+
+int OA_InsertC2CStartLog(sENDC2C *data, char *call_id)
+{
+    logout(LOG_LV1 "OA::DB OA_InsertC2CStartLog()\n");
+
+    if(!is_db_connect) { logout(LOG_LV1 "OA::DB Not Connected!!\n"); return(FALSE); }
+
+    pthread_mutex_lock(&mu_db);
+
+    EXEC SQL WHENEVER SQLERROR DO SQL_Error(__LINE__, "OA_InsertC2CStartLog() Error"); 
+
+    EXEC SQL BEGIN DECLARE SECTION; 
+        VARCHAR CallId[32];
+        VARCHAR Subscriber[24];
+        VARCHAR Callee[24];
+        VARCHAR StartTime[14];
+        VARCHAR EndTime[14];
+        int     CallType;
+        int     Duration;
+        int     ResultCode;
+    EXEC SQL END DECLARE SECTION; 
+
+    strcpy((char *)CallId.arr,      call_id);           CallId.len      = strlen((char *)CallId.arr);
+    strcpy((char *)Subscriber.arr,  data->subscriber);  Subscriber.len  = strlen((char *)Subscriber.arr);
+    strcpy((char *)Callee.arr,      data->callee);      Callee.len      = strlen((char *)Callee.arr);
+    strcpy((char *)StartTime.arr,   data->start_time);  StartTime.len   = strlen((char *)StartTime.arr);
+    strcpy((char *)EndTime.arr,     "0");               EndTime.len     = strlen((char *)EndTime.arr);
+
+    CallType   = data->call_type;
+    Duration   = 0;
+    ResultCode = CODE_815_CONVERSATION;
+
+    EXEC SQL INSERT INTO TBL_CLICKTOCALL_LOG
+    (
+        CALL_ID, SUBCRIBER, CALLEE, CALL_TYPE, START_TIME, END_TIME, DURATION, RESULT_CODE
+    )
+    VALUES 
+    ( 
+        :CallId, :Subscriber, :Callee, :CallType, :StartTime, :EndTime, :Duration, :ResultCode 
+    );
+
+    if(sqlca.sqlcode != 0)
+    {
+        Log_DB_Error();
+        pthread_mutex_unlock(&mu_db);
+        return(FALSE);
+    }
+
+    EXEC SQL COMMIT WORK; 
+    pthread_mutex_unlock(&mu_db);
+
+    return(TRUE);
+}
+
+
+int OA_InsertC2CEndLog(sENDC2C *data, char *call_id)
+{
+    logout(LOG_LV1 "OA::DB OA_InsertC2CEndLog()\n");
+
+    if(!is_db_connect) { logout(LOG_LV1 "OA::DB Not Connected!!\n"); return(FALSE); }
+
+    pthread_mutex_lock(&mu_db);
+
+    EXEC SQL WHENEVER SQLERROR DO SQL_Error(__LINE__, "OA_InsertC2CEndLog() Error"); 
+
+    EXEC SQL BEGIN DECLARE SECTION; 
+        VARCHAR CallId[32];
+        VARCHAR EndTime[14];
+        int     Duration;
+        int     ResultCode;
+    EXEC SQL END DECLARE SECTION; 
+
+    strcpy((char *)CallId.arr,      call_id);           CallId.len      = strlen((char *)CallId.arr);
+    strcpy((char *)EndTime.arr,     data->end_time);    EndTime.len     = strlen((char *)EndTime.arr);
+
+    Duration   = data->duration;
+    ResultCode = CODE_800_SUCCESS;
+
+    EXEC SQL UPDATE TBL_CLICKTOCALL_LOG
+    SET 
+        END_TIME = :EndTime, DURATION = :Duration, RESULT_CODE = :ResultCode
+    WHERE 
+        CALL_ID = :CallId; 
+
+    if(sqlca.sqlcode != 0)
+    {
+        Log_DB_Error();
+        pthread_mutex_unlock(&mu_db);
+        return(FALSE);
+    }
+
+    EXEC SQL COMMIT WORK; 
+    pthread_mutex_unlock(&mu_db);
+
+    return(TRUE);
+}
+
+int OA_InsertC2CFailLog(sENDC2C *data, char *call_id)
+{
+    logout(LOG_LV1 "OA::DB OA_InsertC2CFailLog()\n");
+
+    if(!is_db_connect) { logout(LOG_LV1 "OA::DB Not Connected!!\n"); return(FALSE); }
+
+    pthread_mutex_lock(&mu_db);
+
+    EXEC SQL WHENEVER SQLERROR DO SQL_Error(__LINE__, "OA_InsertC2CFailLog() Error"); 
+
+    EXEC SQL BEGIN DECLARE SECTION; 
+        VARCHAR CallId[32];
+        VARCHAR Subscriber[24];
+        VARCHAR Callee[24];
+        VARCHAR StartTime[14];
+        VARCHAR EndTime[14];
+        int     CallType;
+        int     Duration;
+        int     ResultCode;
+    EXEC SQL END DECLARE SECTION; 
+
+
+    strcpy((char *)CallId.arr,      call_id);           CallId.len      = strlen((char *)CallId.arr);
+    strcpy((char *)Subscriber.arr,  data->subscriber);  Subscriber.len  = strlen((char *)Subscriber.arr);
+    strcpy((char *)Callee.arr,      data->callee);      Callee.len      = strlen((char *)Callee.arr);
+    strcpy((char *)StartTime.arr,   "0");               StartTime.len   = strlen((char *)StartTime.arr);
+    strcpy((char *)EndTime.arr,     "0");               EndTime.len     = strlen((char *)EndTime.arr);
+
+    CallType   = data->call_type;
+    Duration   = 0;
+    ResultCode = data->result;
+
+    EXEC SQL INSERT INTO TBL_CLICKTOCALL_LOG
+    (
+        CALL_ID, SUBCRIBER, CALLEE, CALL_TYPE, START_TIME, END_TIME, DURATION, RESULT_CODE
+    )
+    VALUES 
+    ( 
+        :CallId, :Subscriber, :Callee, :CallType, :StartTime, :EndTime, :Duration, :ResultCode 
+    );
+
+    if(sqlca.sqlcode != 0)
+    {
+        Log_DB_Error();
+        pthread_mutex_unlock(&mu_db);
+        return(FALSE);
+    }
+
+    EXEC SQL COMMIT WORK; 
+    pthread_mutex_unlock(&mu_db);
+
+    return(TRUE);
+}
+
+int OA_SelectC2CLog(sENDC2C *data, char *call_id)
+{
+    logout(LOG_LV1 "OA::DB OA_SelectC2CLog()\n");
+
+    if(!is_db_connect) { logout(LOG_LV1 "OA::DB Not Connected!!\n"); return(FALSE); }
+
+    pthread_mutex_lock(&mu_db);
+
+    EXEC SQL WHENEVER SQLERROR DO SQL_Error(__LINE__, "OA_SelectC2CLog() Error"); 
+
+    EXEC SQL BEGIN DECLARE SECTION; 
+        VARCHAR CallId[32];
+        VARCHAR Subscriber[24];
+        VARCHAR Callee[24];
+        VARCHAR StartTime[14];
+        VARCHAR EndTime[14];
+        int     CallType;
+        int     Duration;
+        int     ResultCode;
+    EXEC SQL END DECLARE SECTION; 
+
+    strcpy((char *)CallId.arr,  call_id);
+    CallId.len = strlen((char *)CallId.arr);
+
+    EXEC SQL SELECT 
+        SUBCRIBER, CALLEE, CALL_TYPE, START_TIME, END_TIME, DURATION, RESULT_CODE
+    INTO
+        :Subscriber, :Callee, :CallType, :StartTime, :EndTime, :Duration, :ResultCode
+    FROM TBL_CLICKTOCALL_LOG
+    WHERE CALL_ID = :CallId;
+
+    if(sqlca.sqlcode != 0)
+    {
+        Log_DB_Error();
+        pthread_mutex_unlock(&mu_db);
+        return(FALSE);
+    }
+
+    EXEC SQL COMMIT WORK; 
+    pthread_mutex_unlock(&mu_db);
+
+    bzero(data, sizeof(sENDC2C));
+    strncpy(data->subscriber,   (char *)Subscriber.arr, TELNO_LEN);
+    strncpy(data->callee,       (char *)Callee.arr,     TELNO_LEN);
+    strncpy(data->start_time,   (char *)StartTime.arr,  DATETIME_LEN);
+    strncpy(data->end_time,     (char *)EndTime.arr,    DATETIME_LEN);
+
+    data->call_type = CallType;
+    data->duration  = Duration;
+    data->result    = ResultCode;
+
+    return(TRUE);
+}

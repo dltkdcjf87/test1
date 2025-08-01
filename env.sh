@@ -1,0 +1,10 @@
+ORACLE_BASE=/home/mcpas/src/library/oracle; export ORACLE_BASE
+ORACLE_HOME=$ORACLE_BASE/10g; export ORACLE_HOME
+ORACLE_SID=EMS; export ORACLE_SID
+NLS_LANG=KOREAN_KOREA.KO16KSC5601; export NLS_LANG
+export ORACLE_SID=EMS
+export TNS_ADMIN=$ORACLE_HOME/network/admin
+export ORA_NLS33=$ORACLE_HOME/ocommon/nls/admin/data
+
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$ORACLE_HOME/lib
+

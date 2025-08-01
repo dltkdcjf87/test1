@@ -1,0 +1,247 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.6	//
+ARR_MAX_CNT	sp_json.h	31;"	d
+AS_080_SVC_CODE	ingw_msg_manager.h	53;"	d
+AS_1541_SVC_CODE	ingw_msg_manager.h	51;"	d
+AS_15XX_SVC_CODE	ingw_msg_manager.h	52;"	d
+AS_CLI_NAME1	ingw_msg_manager.h	47;"	d
+AS_CLI_NAME2	ingw_msg_manager.h	48;"	d
+AS_FB_SVC_CODE	ingw_msg_manager.h	54;"	d
+AS_SR_SVC_CODE	ingw_msg_manager.h	55;"	d
+AreaCode	ingw_msg_manager.h	/^        char AreaCode[11];$/;"	m	struct:_ingw_lbs_body_
+AsTid	ingw_msg_manager.h	/^	int  AsTid;$/;"	m	struct:_req_ingw_arsgw_
+AsTid	ingw_msg_manager.h	/^	int  AsTid;$/;"	m	struct:_req_ingw_arsgw_keep_
+AsTid	ingw_msg_manager.h	/^        int  AsTid;$/;"	m	struct:_res_ingw_arsgw_
+CHECKFIELD	ingw_msg_manager.h	57;"	d
+CJsonUtil	sp_json.cpp	/^CJsonUtil::CJsonUtil()$/;"	f	class:CJsonUtil
+CJsonUtil	sp_json.h	/^class CJsonUtil {$/;"	c
+CMD_ARSGW	ingw_msg_manager.h	40;"	d
+CMD_ARSGW_EXIT	ingw_msg_manager.h	39;"	d
+CMD_ARSGW_KEEP	ingw_msg_manager.h	38;"	d
+CMD_PB_REQ	ingw_msg_manager.h	42;"	d
+CMD_PB_RES	ingw_msg_manager.h	43;"	d
+CMD_PB_RES_RET	ingw_msg_manager.h	44;"	d
+CMD_SIZE	sp_json.h	38;"	d
+COLON	sp_json.h	49;"	d
+CR	sp_json.h	42;"	d
+CTN_MAX_LEN	sp_json.h	32;"	d
+Called	ingw_msg_manager.h	/^	char Called[24+1];$/;"	m	struct:_req_ingw_arsgw_
+Called	ingw_msg_manager.h	/^        char Called[24+1];$/;"	m	struct:_req_ingw_arsgw_keep_
+Calling	ingw_msg_manager.h	/^	char Calling[24+1];$/;"	m	struct:_req_ingw_arsgw_
+Calling	ingw_msg_manager.h	/^	char Calling[24+1];$/;"	m	struct:_req_ingw_rerouting_
+Calling	ingw_msg_manager.h	/^        char Calling[24+1];$/;"	m	struct:_req_ingw_arsgw_keep_
+Calling	ingw_msg_manager.h	/^    char Calling[24+1];$/;"	m	struct:_res_ingw_rerouting_
+Cmd	ingw_msg_manager.h	/^	int  Cmd;$/;"	m	struct:_req_ingw_arsgw_
+Cmd	ingw_msg_manager.h	/^	int  Cmd;$/;"	m	struct:_req_ingw_arsgw_keep_
+Cmd	ingw_msg_manager.h	/^	int Cmd;$/;"	m	struct:_req_ingw_rerouting_
+Cmd	ingw_msg_manager.h	/^        int  Cmd;$/;"	m	struct:_res_ingw_arsgw_
+Cmd	ingw_msg_manager.h	/^    int Cmd;$/;"	m	struct:_res_ingw_rerouting_
+DELIM	sp_json.h	26;"	d
+DELIM1	sp_json.h	27;"	d
+DELIM2	sp_json.h	28;"	d
+DELIM3	sp_json.h	29;"	d
+DOUBLE_QUOTE	sp_json.h	44;"	d
+HORI_TAB	sp_json.h	40;"	d
+INGW_COMM_BODY	ingw_msg_manager.h	/^}INGW_COMM_BODY;$/;"	t	typeref:struct:_ingw_common_body_
+INGW_COMM_BODY_SIZE	ingw_msg_manager.h	112;"	d
+INGW_FP_HEADER	ingw_msg_manager.h	/^}INGW_FP_HEADER;$/;"	t	typeref:struct:_ingw_header_
+INGW_FP_HEADER_SIZE	ingw_msg_manager.h	104;"	d
+INGW_HEARTBEAT_REQ_RES	ingw_msg_manager.h	26;"	d
+INGW_LBS_BODY	ingw_msg_manager.h	/^}INGW_LBS_BODY;$/;"	t	typeref:struct:_ingw_lbs_body_
+INGW_LBS_BODY_SIZE	ingw_msg_manager.h	122;"	d
+INGW_MSG_MANAGER	ingw_msg_manager.cpp	/^INGW_MSG_MANAGER::INGW_MSG_MANAGER()$/;"	f	class:INGW_MSG_MANAGER
+INGW_MSG_MANAGER	ingw_msg_manager.h	/^class INGW_MSG_MANAGER$/;"	c
+INGW_SERVICE_REG	ingw_msg_manager.h	22;"	d
+INGW_SERVICE_REG_ERR	ingw_msg_manager.h	24;"	d
+INGW_SERVICE_REG_OK	ingw_msg_manager.h	23;"	d
+INGW_SERVICE_UNREG	ingw_msg_manager.h	27;"	d
+INGW_SVC_ARSGW	ingw_msg_manager.h	33;"	d
+INGW_SVC_INFO_REQ_RES	ingw_msg_manager.h	25;"	d
+INGW_SVC_LBS	ingw_msg_manager.h	31;"	d
+INGW_SVC_PB	ingw_msg_manager.h	34;"	d
+INGW_SVC_PPDB	ingw_msg_manager.h	30;"	d
+INGW_SVC_REQ	ingw_msg_manager.h	32;"	d
+INGW_SVC_SMS	ingw_msg_manager.h	35;"	d
+JSON_DEBUG	sp_json.cpp	17;"	d	file:
+KtAreaCodeL1	ingw_msg_manager.h	/^        char KtAreaCodeL1[7];$/;"	m	struct:_ingw_lbs_body_
+KtAreaCodeL2	ingw_msg_manager.h	/^        char KtAreaCodeL2[7];$/;"	m	struct:_ingw_lbs_body_
+KtAreaCodeL3	ingw_msg_manager.h	/^        char KtAreaCodeL3[7];$/;"	m	struct:_ingw_lbs_body_
+KtAreaCodeL4	ingw_msg_manager.h	/^        char KtAreaCodeL4[7];$/;"	m	struct:_ingw_lbs_body_
+LEFT_BRACE	sp_json.h	45;"	d
+LEFT_BRACKET	sp_json.h	47;"	d
+LF_NL	sp_json.h	41;"	d
+LLONG_INT	sp_json.h	/^typedef long long int LLONG_INT;$/;"	t
+MSG_MAX_LEN	sp_json.h	34;"	d
+MZERO	sp_json.h	36;"	d
+Passwd	ingw_msg_manager.h	/^	char Passwd[44+1];$/;"	m	struct:_req_ingw_rerouting_
+PayCalled	ingw_msg_manager.h	/^	char PayCalled[24+1];$/;"	m	struct:_req_ingw_arsgw_
+PayCalling	ingw_msg_manager.h	/^	char PayCalling[24+1];$/;"	m	struct:_req_ingw_arsgw_
+PayId	ingw_msg_manager.h	/^	char PayId[24+1];$/;"	m	struct:_req_ingw_arsgw_
+PaySvcKey	ingw_msg_manager.h	/^	int  PaySvcKey;$/;"	m	struct:_req_ingw_arsgw_
+Payment	ingw_msg_manager.h	/^	int Payment;$/;"	m	struct:_req_ingw_rerouting_
+Provider	ingw_msg_manager.h	/^		char Provider[7];$/;"	m	struct:_ingw_lbs_body_
+REQ_INGW_ARSGW	ingw_msg_manager.h	/^}REQ_INGW_ARSGW;$/;"	t	typeref:struct:_req_ingw_arsgw_
+REQ_INGW_ARSGW_EXIT	ingw_msg_manager.h	/^typedef struct _res_ingw_arsgw_ REQ_INGW_ARSGW_EXIT;$/;"	t	typeref:struct:_res_ingw_arsgw_
+REQ_INGW_ARSGW_KEEP	ingw_msg_manager.h	/^}REQ_INGW_ARSGW_KEEP;$/;"	t	typeref:struct:_req_ingw_arsgw_keep_
+REQ_INGW_ARSGW_KEEP_SIZE	ingw_msg_manager.h	152;"	d
+REQ_INGW_ARSGW_SIZE	ingw_msg_manager.h	137;"	d
+REQ_INGW_REROUTING	ingw_msg_manager.h	/^}REQ_INGW_REROUTING;$/;"	t	typeref:struct:_req_ingw_rerouting_
+REQ_INGW_REROUTING_RESULT	ingw_msg_manager.h	/^typedef struct _res_ingw_rerouting_ REQ_INGW_REROUTING_RESULT;$/;"	t	typeref:struct:_res_ingw_rerouting_
+REQ_INGW_REROUTING_SIZE	ingw_msg_manager.h	163;"	d
+RES_INGW_ARSGW	ingw_msg_manager.h	/^}RES_INGW_ARSGW;$/;"	t	typeref:struct:_res_ingw_arsgw_
+RES_INGW_ARSGW_EXIT	ingw_msg_manager.h	/^typedef struct _res_ingw_arsgw_ RES_INGW_ARSGW_EXIT;$/;"	t	typeref:struct:_res_ingw_arsgw_
+RES_INGW_ARSGW_KEEP	ingw_msg_manager.h	/^typedef struct _res_ingw_arsgw_ RES_INGW_ARSGW_KEEP;$/;"	t	typeref:struct:_res_ingw_arsgw_
+RES_INGW_ARSGW_SIZE	ingw_msg_manager.h	143;"	d
+RES_INGW_REROUTING	ingw_msg_manager.h	/^}RES_INGW_REROUTING;$/;"	t	typeref:struct:_res_ingw_rerouting_
+RES_INGW_REROUTING_SIZE	ingw_msg_manager.h	170;"	d
+RIGHT_BRACE	sp_json.h	46;"	d
+RIGHT_BRACKET	sp_json.h	48;"	d
+SPACE	sp_json.h	43;"	d
+STR_MAX_LEN	sp_json.h	33;"	d
+Seq	ingw_msg_manager.h	/^	char Seq[63+1];$/;"	m	struct:_req_ingw_rerouting_
+Seq	ingw_msg_manager.h	/^    char Seq[63+1];$/;"	m	struct:_res_ingw_rerouting_
+Subscriber	ingw_msg_manager.h	/^	char Subscriber[24+1];$/;"	m	struct:_req_ingw_arsgw_
+Subscriber	ingw_msg_manager.h	/^        char Subscriber[24+1];$/;"	m	struct:_req_ingw_arsgw_keep_
+TID_MAX_CNT	sp_json.h	35;"	d
+TRY_COUNT	sp_json.h	30;"	d
+__DEFINE_INGW_MSG_H__	ingw_msg_manager.h	17;"	d
+__SP_JSON_H__	sp_json.h	17;"	d
+_ingw_common_body_	ingw_msg_manager.h	/^typedef struct _ingw_common_body_{$/;"	s
+_ingw_header_	ingw_msg_manager.h	/^typedef struct _ingw_header_{$/;"	s
+_ingw_lbs_body_	ingw_msg_manager.h	/^typedef struct _ingw_lbs_body_{$/;"	s
+_req_ingw_arsgw_	ingw_msg_manager.h	/^typedef struct _req_ingw_arsgw_{\/\/금융결재 중계 요청$/;"	s
+_req_ingw_arsgw_keep_	ingw_msg_manager.h	/^typedef struct _req_ingw_arsgw_keep_{$/;"	s
+_req_ingw_rerouting_	ingw_msg_manager.h	/^typedef struct _req_ingw_rerouting_{$/;"	s
+_res_ingw_arsgw_	ingw_msg_manager.h	/^typedef struct _res_ingw_arsgw_{$/;"	s
+_res_ingw_rerouting_	ingw_msg_manager.h	/^typedef struct _res_ingw_rerouting_{$/;"	s
+body_size	ingw_msg_manager.h	/^        char body_size[16];$/;"	m	struct:_ingw_header_
+client	ingw_msg_manager.h	/^        char client[16];$/;"	m	struct:_ingw_header_
+cmd	ingw_msg_manager.h	/^        char cmd[16];$/;"	m	struct:_ingw_header_
+convertValueToStrJson	sp_json.cpp	/^char* CJsonUtil::convertValueToStrJson(char *az_value)$/;"	f	class:CJsonUtil
+convertValueToStrJsonDf	sp_json.h	125;"	d
+createArsTransBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createArsTransBodyMsg(char *az_body_buf,int an_tid, int an_result,int an_cmd,int an_as_tid)$/;"	f	class:INGW_MSG_MANAGER
+createArsgwReqBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createArsgwReqBodyMsg(char *az_body_buf,char *az_calling,char *az_called, char *az_subscriber, char *az_paycalling,$/;"	f	class:INGW_MSG_MANAGER
+createHeaderMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createHeaderMsg(char *az_header_b,char *az_cmd,char *az_client,char *az_service,char *az_body_size)$/;"	f	class:INGW_MSG_MANAGER
+createReqArsTransKeepBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createReqArsTransKeepBodyMsg(char *az_body_buf,char *az_caling,char *az_called,char *az_subscriber,int az_as_tid)$/;"	f	class:INGW_MSG_MANAGER
+createReqLBSBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createReqLBSBodyMsg(char *az_body_buf,char *az_mdn, char *az_calling, char *az_subscriber)$/;"	f	class:INGW_MSG_MANAGER
+createReqReroutingBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createReqReroutingBodyMsg(char *az_body_buf,char *az_calling, char *az_seq,char *az_passwd, int an_payment)$/;"	f	class:INGW_MSG_MANAGER
+createResReroutingBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createResReroutingBodyMsg(char *az_body_buf,int an_result,char *az_calling, char *az_seq,char *az_comm_seq)$/;"	f	class:INGW_MSG_MANAGER
+createResReroutingResBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createResReroutingResBodyMsg(char *az_body_buf,int an_tid,int an_result,char *az_calling, char *az_seq)$/;"	f	class:INGW_MSG_MANAGER
+createRespLBSBodyMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createRespLBSBodyMsg(char *az_body_buf,int an_tid,int an_seq, int an_svc, int an_result,char (*az_kt_area_code)[CMD_SIZE], char *az_area_code)$/;"	f	class:INGW_MSG_MANAGER
+createRspArsgwBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createRspArsgwBodyMsg(char *az_body_buf,LLONG_INT an_tid, int an_result,int an_cmd,int an_as_tid,char *az_pay_id)$/;"	f	class:INGW_MSG_MANAGER
+createSMSBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::createSMSBodyMsg(char *az_body_buf,char *az_calling, char *az_called, char *az_callback, int an_text_len, char *az_text, int an_chg_flag, int an_chg_code,char *az_chg_name)$/;"	f	class:INGW_MSG_MANAGER
+createSvcHBMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createSvcHBMsg(char *az_header_b)$/;"	f	class:INGW_MSG_MANAGER
+createSvcHBRespMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createSvcHBRespMsg(char *az_header_b,char *az_cmd,char *az_client)$/;"	f	class:INGW_MSG_MANAGER
+createSvcRegMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createSvcRegMsg(char *az_header_b)$/;"	f	class:INGW_MSG_MANAGER
+createSvcRegRespMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createSvcRegRespMsg(char *az_header_b,char *az_cmd,char *az_client)$/;"	f	class:INGW_MSG_MANAGER
+createSvcUnreg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::createSvcUnreg(char *az_header_b)$/;"	f	class:INGW_MSG_MANAGER
+delWSValueJson	sp_json.cpp	/^int CJsonUtil::delWSValueJson(char* az_value)$/;"	f	class:CJsonUtil
+delWSValueJsonDf	ingw_msg_manager.h	72;"	d
+delWSValueJsonDf	sp_json.h	106;"	d
+g_Tid_cnt	sp_json.h	/^	int  g_Tid_cnt;	$/;"	m	class:CJsonUtil
+g_chk_end_p	sp_json.h	/^	char g_chk_end_p[3][2];$/;"	m	class:CJsonUtil
+g_cjson	sp_json.cpp	/^CJsonUtil g_cjson;$/;"	v
+getASClientName	ingw_msg_manager.cpp	/^char* INGW_MSG_MANAGER::getASClientName()$/;"	f	class:INGW_MSG_MANAGER
+getArrayNbJson	sp_json.cpp	/^int CJsonUtil::getArrayNbJson(char* az_arr_msg,char (*az_arr_buf)[CTN_MAX_LEN])$/;"	f	class:CJsonUtil
+getArrayNbJsonDf	sp_json.h	115;"	d
+getArrayStrJson	sp_json.cpp	/^int CJsonUtil::getArrayStrJson(char* az_arr_msg,char (*az_arr_buf)[CTN_MAX_LEN])$/;"	f	class:CJsonUtil
+getArrayStrJsonDf	sp_json.h	114;"	d
+getArsgwReqBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getArsgwReqBodyMsg(char *az_arsgw_body_msg,INGW_COMM_BODY *axp_comm_body,REQ_INGW_ARSGW *axp_req_ingw_arsgw)$/;"	f	class:INGW_MSG_MANAGER
+getArsgwTransBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getArsgwTransBodyMsg(char *az_arsgw_body_msg,INGW_COMM_BODY *axp_comm_body,RES_INGW_ARSGW *axp_res_ingw_arsgw)$/;"	f	class:INGW_MSG_MANAGER
+getAsTidARSGWBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getAsTidARSGWBodyMsg(char *az_ars_body_msg)$/;"	f	class:INGW_MSG_MANAGER
+getCheckType	sp_json.cpp	/^int CJsonUtil::getCheckType(char ac_delim)$/;"	f	class:CJsonUtil
+getCheckTypeDf	ingw_msg_manager.h	86;"	d
+getCheckTypeDf	sp_json.h	122;"	d
+getCmdARSGWBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getCmdARSGWBodyMsg(char *az_ars_body_msg)$/;"	f	class:INGW_MSG_MANAGER
+getCommonBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getCommonBodyMsg(char *az_comm_body_msg,INGW_COMM_BODY *axp_comm_body)$/;"	f	class:INGW_MSG_MANAGER
+getReqHeaderMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::getReqHeaderMsg(char *az_resp_msg,INGW_FP_HEADER *axp_ingw_header)$/;"	f	class:INGW_MSG_MANAGER
+getReroutingBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getReroutingBodyMsg(char *az_arsgw_body_msg,INGW_COMM_BODY *axp_comm_body,REQ_INGW_REROUTING *axp_res_ingw_rerouting)$/;"	f	class:INGW_MSG_MANAGER
+getReroutingResultBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getReroutingResultBodyMsg(char *az_arsgw_body_msg,INGW_COMM_BODY *axp_comm_body,REQ_INGW_REROUTING_RESULT *axp_res_ingw_rerouting_result)$/;"	f	class:INGW_MSG_MANAGER
+getRespHeaderMsg	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::getRespHeaderMsg(char *az_resp_msg,INGW_FP_HEADER *axp_ingw_header)$/;"	f	class:INGW_MSG_MANAGER
+getRespLBSBodyMsg	ingw_msg_manager.cpp	/^int INGW_MSG_MANAGER::getRespLBSBodyMsg(char *az_lbs_body_msg,INGW_COMM_BODY *axp_comm_body,INGW_LBS_BODY *axp_lbs_body)$/;"	f	class:INGW_MSG_MANAGER
+getTokenJson	sp_json.cpp	/^int CJsonUtil::getTokenJson(char *message,char (*str)[CTN_MAX_LEN],char* delim) \/\/char str[][12]        $/;"	f	class:CJsonUtil
+getTokenJsonDf	ingw_msg_manager.h	73;"	d
+getTokenJsonDf	sp_json.h	107;"	d
+getValueArrayJson	sp_json.cpp	/^int CJsonUtil::getValueArrayJson(char* az_in_msg,char* az_name,char *az_arr_val)$/;"	f	class:CJsonUtil
+getValueArrayJsonDf	ingw_msg_manager.h	79;"	d
+getValueArrayJsonDf	sp_json.h	113;"	d
+getValueEndPointJson	sp_json.cpp	/^char* CJsonUtil::getValueEndPointJson(char* az_start_p, int an_type)$/;"	f	class:CJsonUtil
+getValueEndPointJsonDf	ingw_msg_manager.h	82;"	d
+getValueEndPointJsonDf	sp_json.h	118;"	d
+getValueNumberJson	sp_json.cpp	/^LLONG_INT CJsonUtil::getValueNumberJson(char* az_in_msg,char* az_name)$/;"	f	class:CJsonUtil
+getValueNumberJsonDf	ingw_msg_manager.h	77;"	d
+getValueNumberJsonDf	sp_json.h	111;"	d
+getValueObjectJson	sp_json.cpp	/^int CJsonUtil::getValueObjectJson(char* az_in_msg,char* az_name,char* az_st_val)$/;"	f	class:CJsonUtil
+getValueObjectJsonDf	ingw_msg_manager.h	81;"	d
+getValueObjectJsonDf	sp_json.h	117;"	d
+getValueStr2Json	sp_json.cpp	/^int CJsonUtil::getValueStr2Json(char* az_in_msg,char* az_name,char* az_value,int an_type)$/;"	f	class:CJsonUtil
+getValueStr2JsonDf	ingw_msg_manager.h	80;"	d
+getValueStr2JsonDf	sp_json.h	116;"	d
+getValueStrJson	sp_json.cpp	/^int CJsonUtil::getValueStrJson(char* az_in_msg,char* az_name,char* az_value)$/;"	f	class:CJsonUtil
+getValueStrJsonDf	ingw_msg_manager.h	78;"	d
+getValueStrJsonDf	sp_json.h	112;"	d
+getValueTidJson	sp_json.cpp	/^int CJsonUtil::getValueTidJson()$/;"	f	class:CJsonUtil
+getValueTidJsonDf	ingw_msg_manager.h	94;"	d
+getValueTidJsonDf	sp_json.h	130;"	d
+m_as_clint	ingw_msg_manager.h	/^	char m_as_clint[12];$/;"	m	class:INGW_MSG_MANAGER
+main	sp_json.cpp	/^int main()$/;"	f
+readMsg	sp_json.cpp	/^int CJsonUtil::readMsg(char *az_read_msg,char *az_name)$/;"	f	class:CJsonUtil
+readMsgDf	ingw_msg_manager.h	93;"	d
+readMsgDf	sp_json.h	129;"	d
+result	ingw_msg_manager.h	/^        LLONG_INT result;$/;"	m	struct:_ingw_common_body_
+seq	ingw_msg_manager.h	/^	LLONG_INT seq;	$/;"	m	struct:_req_ingw_rerouting_
+seq	ingw_msg_manager.h	/^        LLONG_INT seq;$/;"	m	struct:_ingw_common_body_
+setASClientName	ingw_msg_manager.cpp	/^void INGW_MSG_MANAGER::setASClientName(char *az_as_name)$/;"	f	class:INGW_MSG_MANAGER
+setBodyMsg	sp_json.cpp	/^void CJsonUtil::setBodyMsg(char *az_obj_buf,char *az_obj_name,int an_type)$/;"	f	class:CJsonUtil
+setBodyMsgDf	ingw_msg_manager.h	83;"	d
+setBodyMsgDf	sp_json.h	119;"	d
+setBodySize	sp_json.cpp	/^void CJsonUtil::setBodySize(char *az_body_size,int an_body_size)$/;"	f	class:CJsonUtil
+setBodySizeDf	ingw_msg_manager.h	85;"	d
+setBodySizeDf	sp_json.h	121;"	d
+setDelimJson	sp_json.cpp	/^void CJsonUtil::setDelimJson()$/;"	f	class:CJsonUtil
+setDelimJsonDf	ingw_msg_manager.h	92;"	d
+setDelimJsonDf	sp_json.h	128;"	d
+setHeadCliMsg	ingw_msg_manager.h	69;"	d
+setHeadCliMsg	sp_json.h	103;"	d
+setHeadCmdMsg	ingw_msg_manager.h	67;"	d
+setHeadCmdMsg	sp_json.h	101;"	d
+setHeadSizeMsg	ingw_msg_manager.h	70;"	d
+setHeadSizeMsg	sp_json.h	104;"	d
+setHeadSvcMsg	ingw_msg_manager.h	68;"	d
+setHeadSvcMsg	sp_json.h	102;"	d
+setHeaderMsg	sp_json.cpp	/^void CJsonUtil::setHeaderMsg(char *az_msg_buf,char *az_cmd,int az_type)$/;"	f	class:CJsonUtil
+setTotalMsg	sp_json.cpp	/^void CJsonUtil::setTotalMsg(char *az_msg_buf,char *az_body_msg)$/;"	f	class:CJsonUtil
+setTotalMsgDf	ingw_msg_manager.h	84;"	d
+setTotalMsgDf	sp_json.h	120;"	d
+setValueArrayJson	sp_json.cpp	/^void CJsonUtil::setValueArrayJson(char *az_arr_buf,char *az_arr_name,int an_type)$/;"	f	class:CJsonUtil
+setValueArrayJsonDf	ingw_msg_manager.h	88;"	d
+setValueArrayJsonDf	sp_json.h	124;"	d
+setValueIntJson	sp_json.cpp	/^void CJsonUtil::setValueIntJson(char *az_str_buf,char *az_field_v,int an_value)$/;"	f	class:CJsonUtil
+setValueIntJsonDf	ingw_msg_manager.h	89;"	d
+setValueIntJsonDf	sp_json.h	126;"	d
+setValueLLongJson	sp_json.cpp	/^void CJsonUtil::setValueLLongJson(char *az_str_buf,char *az_field_v,LLONG_INT an_value)$/;"	f	class:CJsonUtil
+setValueLLongJsonDf	ingw_msg_manager.h	90;"	d
+setValueObjectJson	sp_json.cpp	/^void CJsonUtil::setValueObjectJson(char *az_obj_buf,char *az_obj_name,int an_type)$/;"	f	class:CJsonUtil
+setValueObjectJsonDf	ingw_msg_manager.h	87;"	d
+setValueObjectJsonDf	sp_json.h	123;"	d
+setValueStrJson	sp_json.cpp	/^void CJsonUtil::setValueStrJson(char *az_str_buf,char *az_field_v,char *az_value)$/;"	f	class:CJsonUtil
+setValueStrJsonDf	ingw_msg_manager.h	91;"	d
+setValueStrJsonDf	sp_json.h	127;"	d
+strLTrim	sp_json.cpp	/^int CJsonUtil::strLTrim(char *az_string,char ac_delim)$/;"	f	class:CJsonUtil
+strLTrimDf	ingw_msg_manager.h	74;"	d
+strLTrimDf	sp_json.h	108;"	d
+strRTrim	sp_json.cpp	/^int CJsonUtil::strRTrim(char *az_string,char ac_delim)$/;"	f	class:CJsonUtil
+strRTrimDf	ingw_msg_manager.h	75;"	d
+strRTrimDf	sp_json.h	109;"	d
+strTrim	sp_json.cpp	/^int CJsonUtil::strTrim(char *az_string,char ac_delim)$/;"	f	class:CJsonUtil
+strTrimDf	ingw_msg_manager.h	76;"	d
+strTrimDf	sp_json.h	110;"	d
+svc	ingw_msg_manager.h	/^        LLONG_INT svc;$/;"	m	struct:_ingw_common_body_
+svc_name	ingw_msg_manager.h	/^        char svc_name[16];$/;"	m	struct:_ingw_header_
+tid	ingw_msg_manager.h	/^        LLONG_INT tid;$/;"	m	struct:_ingw_common_body_
+~CJsonUtil	sp_json.cpp	/^CJsonUtil::~CJsonUtil()$/;"	f	class:CJsonUtil
+~INGW_MSG_MANAGER	ingw_msg_manager.cpp	/^INGW_MSG_MANAGER::~INGW_MSG_MANAGER()$/;"	f	class:INGW_MSG_MANAGER
